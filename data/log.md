@@ -447,3 +447,16 @@
 - 🟡 KUKLY: 0 nových. Objednávky s adresou 2 (l.lhotska 20 €, misa_cz77 – chýba meno), e_kov.acova – treba adresu.
 - ElevenLabs: ~6 400 kreditov.
 - POSLEDNÝ_KOMENT_TS: 2026-11-28T03:10:00Z
+
+## 29.11. ~02:40 – 03:05 – Samuel: večerný beh
+- IG svah.followerov ✅. **IG 9 050** (+133 za deň).
+- 🔥 Roly reel DgRRnayNpBA = REKORD: 6 102 zhliadnutí / 227 ♥ / 169 komentov (takmer všetko „čím chcem byť“). Otázka „čím chceš byť“ funguje lepšie ako farby.
+- SYNC (komenty od 28.11. 03:10Z – 177): automatická klasifikácia rolí podľa kľúčových slov, IBA followeri → **+80 rolí** (rescue +11, coach +29, kids +11, ratrak +10 (+matko6690 z DM), hotel +11, lift +6, snow +2, police +1, sled +1, skuter +1). michal_srutek presunutý z ratrak → police + `ROLE_CHIEF` „👑 ŠÉF POLÍCIE NA SVAHU“ (index+beta). +12 lyžiarov (farby: ninafoffova tmavozelená, nel_li2.2 pink, damian_sct13/valusenka19/karol.vankova16/_alzbet___ ružová, _ta_ja_znam_ oranžová, _samooo_l červená, dave_19k modrá; snowboardisti i_am_ninusa, its_m1ch41, heli.jadrna, zariii.dicer, jakub_svecdirt14). Čakáreň +114. Lyžiari 3 305 · čakáreň 5 782.
+- Neprideľované (čaká/iné): správca/inštruktorka klziska (peter.peller24, domca_190 – coach), krasokorčuliarky, hokejový tréner (juraj.slc_16 – coach), „majiteľ/riaditeľ/vedúci“ (postavavaclav, matim2016, frwnk_q123, annabellka2014, vani_888888888, miichalhampl), Red Bull lyžiari, boulařka (eluskqqqq), dvojposchodová chatka (romanecka_2290), letisko (goalkeepertheodor_sulc_fan, nesleduje). ~40 nefolloweri s prianím rolí – „daj follow“ HROMADNE NEPOSIELANÉ (IG anti-spam).
+- DM: šarlotka (sarlotkaaa_11) lektorka → coach ✅ odpísané; adrisaaaeq (druhá trénerka freestyle) prijatá + odpísané (coach); anicka.s_dance5 poďakovanie – prijaté, odpísané; matko6690 rolbár – prijaté, ratrak, odpísané. Přemek Bořitel (chlorid.sodny2) – promo cudzieho účtu, neprijaté. voj.tik1045 – zdieľaný príspevok, bez odpovede.
+- 🎬 REEL `roly2911` ZVEREJNENÝ (DgTsQWmtJiy, 33 s, hlas Brian, ?den): 166 komentov → 80 rolí → michal_srutek šéf polície → horská služba +11 → tréneri +40 → rolbári +11 → 9 050 / do klziska 450 → „chýbaš tu?“. POPIS overený cez API ✅ (opravené číslo bufet +11).
+- 🧓 DEDKO: stále 2 (adam638933, iva_na542), DM 0; reel 1 268 / 17 / 4.
+- 🗳️ Hlasovanie DgI7kHrtMRt: +1 hlas (rich89756ard „2“) → hokej 17 · vírivka 6 · skatepark 6. UZAVRIEŤ v ďalšom behu → postaviť večerný hokej (hokejisti: juraj.slc_16 tréner hokeja, stepanhokejsta_10, prostehokejista, figi.hockey.boy66).
+- 🟡 KUKLY: 0 nových. Objednávky s adresou 2 (l.lhotska 20 €, misa_cz77 – chýba meno), e_kov.acova – treba adresu.
+- ElevenLabs: ~5 900 kreditov.
+- POSLEDNÝ_KOMENT_TS: 2026-11-29T01:40:00Z
