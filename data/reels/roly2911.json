@@ -1,0 +1,99 @@
+{
+ "align": "cust",
+ "focus": "elca_novak",
+ "voice": "voice_roly2911",
+ "out": "reel_roly2911",
+ "boardN": 9050,
+ "goal": [
+  9500,
+  "Do klziska ⛸️"
+ ],
+ "sents": [
+  "Napísali ste stošesťdesiatšesť komentárov, čím chcete byť. A my sme to splnili!",
+  "Michal čakal najdlhšie. Od dnes je šéf polície na svahu.",
+  "Horská služba má jedenásť nových záchranárov.",
+  "Trénerov a inštruktorov pribudlo štyridsať.",
+  "A v garáži ratraku je jedenásť nových rolbárov.",
+  "Je nás deväťtisícpäťdesiat. Do klziska chýba už len štyristopäťdesiat!",
+  "Chýbaš tu? Napíš do komentára, čím chceš byť."
+ ],
+ "segs": [
+  {
+   "shot": "crowdWide",
+   "cap": [
+    "*166* komentárov 🤯",
+    "→ *80 nových rolí* ✅"
+   ],
+   "y": 1400
+  },
+  {
+   "shot": "tagCam",
+   "tag": "michal_srutek",
+   "dist": 12,
+   "cap": [
+    "@michal_srutek",
+    "👑 *ŠÉF POLÍCIE*"
+   ],
+   "y": 1400,
+   "comment": [
+    "michal_srutek",
+    "cekam porad na policejní stanici s tim ze jsem šéf policejní stanice"
+   ],
+   "cy": 420
+  },
+  {
+   "shot": "tagCam",
+   "tag": "karol.vankova16",
+   "dist": 14,
+   "cap": [
+    "🚁 *HORSKÁ SLUŽBA*",
+    "+11 záchranárov"
+   ],
+   "y": 1400
+  },
+  {
+   "shot": "tagCam",
+   "tag": "jurciovabianca",
+   "dist": 15,
+   "cap": [
+    "🎿 *TRÉNERI*",
+    "+40 trénerov a inštruktorov"
+   ],
+   "y": 1400
+  },
+  {
+   "shot": "ratrak",
+   "cap": [
+    "🚜 *ROLBÁRI*",
+    "+11 v garáži ratraku"
+   ],
+   "y": 1250
+  },
+  {
+   "shot": "evWide",
+   "cap": [
+    "*9 050* followerov",
+    "do ⛸️ *KLZISKA* už len 450"
+   ],
+   "y": 620,
+   "ov": "goal"
+  },
+  {
+   "shot": "lodge",
+   "cap": [
+    "Chýbaš tu? 👀",
+    "napíš *čím chceš byť* 👇"
+   ],
+   "y": 1400
+  }
+ ],
+ "end": [
+  [
+   "Napíš *čím chceš byť* 👇",
+   "+ farbu bundy"
+  ],
+  [
+   "svahfollowerov.online · odkaz v bio"
+  ]
+ ]
+}
