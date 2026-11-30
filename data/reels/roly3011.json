@@ -1,0 +1,122 @@
+{
+ "align": "cust",
+ "focus": "elca_novak",
+ "voice": "voice_roly3011",
+ "out": "reel_roly3011",
+ "boardN": 9094,
+ "goal": [
+  9500,
+  "Do klziska ⛸️"
+ ],
+ "sents": [
+  "Ďalšie kolo splnených prianí! Napísali ste, čím chcete byť.",
+  "Od dnes máme hlavnú trénerku snowboardu.",
+  "Adriana trénuje freestyle v snowparku.",
+  "Polícia na svahu má dve nové posily.",
+  "Radko je veliteľ chaty a v bufete pribudla predavačka.",
+  "A Viktória v horskej službe zachraňuje zvieratá.",
+  "Chýbaš tu? Napíš do komentára, čím chceš byť."
+ ],
+ "segs": [
+  {
+   "shot": "crowdWide",
+   "cap": [
+    "*SPLNENÉ* priania ✅",
+    "kolo 3"
+   ],
+   "y": 1400
+  },
+  {
+   "shot": "tagCam",
+   "tag": "jo_yuri_fanpage222",
+   "dist": 12,
+   "cap": [
+    "@jo_yuri_fanpage222",
+    "👑 *HLAVNÁ TRÉNERKA SNOWBOARDU*"
+   ],
+   "y": 1400,
+   "comment": [
+    "jo_yuri_fanpage222",
+    "Chcem mať rúžovú bundu a chcem byť hlavná trénerka snowboardu"
+   ],
+   "cy": 420
+  },
+  {
+   "shot": "tagCam",
+   "tag": "adrisaaaeq",
+   "dist": 12,
+   "cap": [
+    "@adrisaaaeq",
+    "🏂 *TRÉNERKA FREESTYLE*"
+   ],
+   "y": 1400,
+   "comment": [
+    "adrisaaaeq",
+    "Byt druhý trenér freestyle"
+   ],
+   "cy": 420
+  },
+  {
+   "shot": "tagCam",
+   "tag": "domiii3939",
+   "dist": 13,
+   "cap": [
+    "🚓 *POLÍCIA*",
+    "+2 nové posily"
+   ],
+   "y": 1400,
+   "comment": [
+    "domiii3939",
+    "chcem byť policajtka v čiernej bunde"
+   ],
+   "cy": 420
+  },
+  {
+   "shot": "tagCam",
+   "tag": "oficial_hotvath_",
+   "dist": 13,
+   "cap": [
+    "@oficial_hotvath_",
+    "🏠 *VELITEĽ CHATY*"
+   ],
+   "y": 1400,
+   "comment": [
+    "oficial_hotvath_",
+    "Chcem bit velitel chati. Prosim"
+   ],
+   "cy": 420
+  },
+  {
+   "shot": "tagCam",
+   "tag": "mihalovicovaviktoria",
+   "dist": 13,
+   "cap": [
+    "🚁 *HORSKÁ SLUŽBA*",
+    "záchranárka zvierat 🐾"
+   ],
+   "y": 1400,
+   "comment": [
+    "mihalovicovaviktoria",
+    "Ja chcem byť záchranárka zvierat 😍 pls"
+   ],
+   "cy": 420
+  },
+  {
+   "shot": "lodge",
+   "cap": [
+    "Chýbaš tu? 👀",
+    "napíš *čím chceš byť* 👇"
+   ],
+   "y": 1400
+  }
+ ],
+ "end": [
+  [
+   "Napíš *čím chceš byť* 👇",
+   "+ farbu bundy"
+  ],
+  [
+   "svahfollowerov.online · odkaz v bio"
+  ]
+ ]
+}

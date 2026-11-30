@@ -1,0 +1,84 @@
+{
+ "align": "cust",
+ "focus": "elca_novak",
+ "voice": "voice_hokej3011",
+ "out": "reel_hokej3011",
+ "boardN": 9094,
+ "goal": [
+  9500,
+  "Do klziska ⛸️"
+ ],
+ "sents": [
+  "Hlasovali ste, čo postavíme na svahu. Vyhral hokej so sedemnástimi hlasmi!",
+  "Tak sme postavili večerné hokejové ihrisko pod svetlami.",
+  "Hrajú tu červení proti modrým.",
+  "Puk lieta od hokejky k hokejke a brankári chytajú.",
+  "Je nás deväťtisícdeväťdesiatštyri. Pri deväťtisícpäťsto otvoríme klzisko!",
+  "Chceš hrať hokej na svahu? Napíš do komentára hokej a farbu dresu."
+ ],
+ "segs": [
+  {
+   "shot": "crowdWide",
+   "cap": [
+    "🗳️ hlasovanie *VYHRAL HOKEJ*",
+    "17 : 6 : 6"
+   ],
+   "y": 1400,
+   "comment": [
+    "tobiasko.pjentek",
+    "3 🏒"
+   ],
+   "cy": 420
+  },
+  {
+   "shot": "rink",
+   "cap": [
+    "*NOVÉ* na svahu 🏒",
+    "večerný hokej"
+   ],
+   "y": 1400
+  },
+  {
+   "shot": "rinkLow",
+   "cap": [
+    "🔴 *ČERVENÍ* vs *MODRÍ* 🔵"
+   ],
+   "y": 1400
+  },
+  {
+   "shot": "rinkLow",
+   "rlA": 4.2,
+   "cap": [
+    "puk letí... 🥅"
+   ],
+   "y": 1400
+  },
+  {
+   "shot": "evWide",
+   "cap": [
+    "*9 094* followerov",
+    "pri 9 500 ⛸️ *KLZISKO*"
+   ],
+   "y": 620,
+   "ov": "goal"
+  },
+  {
+   "shot": "rink",
+   "rkA": 3.6,
+   "cap": [
+    "Chceš hrať? 🏒",
+    "napíš *HOKEJ + farbu dresu* 👇"
+   ],
+   "y": 1400
+  }
+ ],
+ "end": [
+  [
+   "Napíš *HOKEJ* 🏒",
+   "+ farbu dresu"
+  ],
+  [
+   "svahfollowerov.online · odkaz v bio"
+  ]
+ ]
+}
