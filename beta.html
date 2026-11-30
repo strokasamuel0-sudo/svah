@@ -483,6 +483,10 @@ const LODGE=polar(window.__lodgeR||1078, R0.th+(window.__lodgeA||.075)); ZONES.p
 /* 🌭 bufet / stánok s občerstvením (nápad spiderman_76765, 17.11.) */
 const BUFET=polar(1015, R0.th+.10); ZONES.push({x:BUFET.x,z:BUFET.z,r:18});
 ZONES.push({x:FIRE.S.x,z:FIRE.S.z,r:34}); for(let d=14;d<FIRE.off;d+=12) ZONES.push({x:ROAD[FIRE.k0].x+FIRE.nx*d,z:ROAD[FIRE.k0].z+FIRE.nz*d,r:9});
+/* 🏒 večerný hokej (30. 11., vyhral hlasovanie 17 : 6 : 6) – ľadová plocha pri ceste */
+const RINK=(()=>{ const n=ROAD.length; const k0=Math.round(n*(window.__rinkK||.79)); const A=ROAD[k0], B=ROAD[k0+1], dx=B.x-A.x, dz=B.z-A.z, L=Math.hypot(dx,dz)||1; let nx=-dz/L, nz=dx/L; if(nx*A.x+nz*A.z<0){ nx=-nx; nz=-nz; }
+  const off=window.__rinkOff||110, S=new THREE.Vector3(A.x+nx*off,0,A.z+nz*off); return {k0,S,nx,nz,off}; })();
+ZONES.push({x:RINK.S.x,z:RINK.S.z,r:46}); for(let d=14;d<RINK.off-30;d+=12) ZONES.push({x:ROAD[RINK.k0].x+RINK.nx*d,z:ROAD[RINK.k0].z+RINK.nz*d,r:8});
 /* 🛹 halfpipe + boulová trať (míľnik 5500) */
 const HP_LAT=-95; for(let s=.04;s<=.98;s+=.03){ const P=runPt(FS,s,HP_LAT,new THREE.Vector3()); ZONES.push({x:P.x,z:P.z,r:25}); }
 { const P=polar(990, R0.th+.12); ZONES.push({x:P.x,z:P.z,r:6}); }
@@ -554,7 +558,7 @@ const ROLE_TXT = {
 };
 const RATRAK_CHIEF='_r.majerech_'; /* vedúci ratrakárov – prianie z 25.–26. 11. (Deň 1, Deň 2…) */
 function groomDriver(st){ const c=ROLES.ratrak.filter(u=>roleOf.get(u)==='ratrak'); if(!c.length) return ''; if(c.includes(RATRAK_CHIEF)&&st.session%2===0) return RATRAK_CHIEF; const o=c.filter(u=>u!==RATRAK_CHIEF); return o.length?o[Math.floor(st.session/2)%o.length]:c[0]; }
-const ROLE_CHIEF={'adr1._.nn':'👑 HLAVNÝ TRÉNER FREESTYLE','michal_srutek':'👑 ŠÉF POLÍCIE NA SVAHU'}; /* prianie z DM 27. 11. */
+const ROLE_CHIEF={'adr1._.nn':'👑 HLAVNÝ TRÉNER FREESTYLE','michal_srutek':'👑 ŠÉF POLÍCIE NA SVAHU','jo_yuri_fanpage222':'👑 HLAVNÁ TRÉNERKA SNOWBOARDU'}; /* prianie z DM 27. 11. */
 function roleLive(p){ const t0=roleLive0(p), c=ROLE_CHIEF[p.u]; return c?c+' · '+t0:t0; }
 function roleLive0(p){
   const t = (Date.now()/1000)%86400;
@@ -931,6 +935,28 @@ function buildWorld(){
     const s1=makeSign(['🚒 HASIČSKÁ STANICA','splnené pri 7500 followeroch'],'#C8102E','#fff',768,200); s1.scale.multiplyScalar(.34); s1.position.copy(S).add(new THREE.Vector3(0,36,0)); scene.add(s1);
     G.updateMatrixWorld(true); const gate=G.localToWorld(new THREE.Vector3(9.5,0,10));
     WORLD.fire={G,S:S.clone(),gate,truck,crew,bell,hA,k0:FIRE.k0,v1:new THREE.Vector3()}; window.__fire=true; }
+  { const hA=(x,z)=>WORLD.ev.hAt(x,z), S=RINK.S.clone(), G=new THREE.Group(); const R=ROAD[RINK.k0];
+    let y0=-1e9; for(const [ax,az] of [[-34,-19],[34,-19],[-34,19],[34,19],[0,0]]){ const yaw=Math.atan2(R.x-S.x,R.z-S.z), c=Math.cos(yaw), sn=Math.sin(yaw); y0=Math.max(y0,hA(S.x+ax*c+az*sn,S.z-ax*sn+az*c)); }
+    S.y=y0+.4; G.position.copy(S); G.lookAt(R.x,S.y,R.z); scene.add(G);
+    const L=c=>new THREE.MeshLambertMaterial({color:c}), B=c=>new THREE.MeshBasicMaterial({color:c}), wht=L('#f4f8fc'), blu=L('#123A75'), red=L('#C8102E'), dk=L('#2B2D31');
+    const box=(w,h,d,m,x,y,z,par)=>{ const o=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),m); o.position.set(x,y,z); (par||G).add(o); return o; };
+    box(70,10,40,L('#dfe6ee'),0,-5,0);
+    box(60,.2,30,L('#d6eeff'),0,.1,0);
+    box(.5,.03,30,red,0,.22,0); for(const x of [-10,10]) box(.5,.03,30,L('#1E5AA8'),x,.22,0); for(const x of [-26,26]) box(.25,.03,30,red,x,.22,0);
+    const cc=new THREE.Mesh(new THREE.RingGeometry(4,4.4,32).rotateX(-Math.PI/2),L('#1E5AA8')); cc.position.y=.23; G.add(cc);
+    for(const z of [-15,15]){ box(60,1.2,.3,wht,0,.8,z); box(60,.2,.38,L('#F2B705'),0,1.45,z); }
+    for(const x of [-30,30]){ box(.3,1.2,30,wht,x,.8,0); box(.38,.2,30,L('#F2B705'),x,1.45,0); }
+    for(const sg of [-1,1]){ const gx=sg*26.5; box(.15,1.2,.15,red,gx,.8,-1.6); box(.15,1.2,.15,red,gx,.8,1.6); box(.15,.15,3.4,red,gx,1.4,0); const net=new THREE.Mesh(new THREE.BoxGeometry(1.1,1.2,3.2),new THREE.MeshLambertMaterial({color:'#ffffff',transparent:true,opacity:.45})); net.position.set(gx+sg*.6,.8,0); G.add(net); }
+    for(const [x,z] of [[-33,-18],[33,-18],[-33,18],[33,18]]){ box(.5,16,.5,L('#5b6470'),x,8,z); const lamp=box(3.2,.9,1.4,B('#fff6c8'),x*.97,16,z*.95); }
+    box(14,1,1.6,dk,-12,.5,17.6); box(14,1,1.6,dk,12,.5,17.6);
+    const s1=makeSign(['🏒 VEČERNÝ HOKEJ','vyhral hlasovanie 17 : 6 : 6 🗳️'],'#123A75','#fff',768,200); s1.scale.multiplyScalar(.34); s1.position.set(0,20,-20); G.add(s1);
+    const names=['juraj.slc_16','stepanhokejsta_10','prostehokejista','figi.hockey.boy66','_r.majerech_','matuslesky','kikecik15_','tobiasko.pjentek','damiansuriak753','chourak_jr'];
+    const pl=[]; for(let k=0;k<10;k++){ const team=k%2, col=team?'#1E5AA8':'#C8102E', p=people.find(q=>q.u===names[k]); const g=new THREE.Group(); const r=buildRacer({c:col,ti:0,pcHex:'#22262d',hcHex:team?'#f4f8fc':'#2B2D31',scHex:'#2B2D31'}); r.children.slice(-2).forEach(o=>{ if(o.geometry&&o.geometry.parameters&&o.geometry.parameters.depth>1.2) o.visible=false; }); g.add(r);
+      const st=new THREE.Mesh(new THREE.BoxGeometry(.08,.08,1.5),dk); st.position.set(.35,.25,.55); st.rotation.x=.35; g.add(st); g.scale.setScalar(1.25); G.add(g);
+      pl.push({g,team,u:names[k],ax:6+((k*7)%13),az:3+((k*5)%9),cx:(team?6:-6)+((k*3)%5)-2,cz:((k*11)%7)-3,w:(.35+((k*13)%7)*.05)*(k%3?1:-1),ph:k*1.7}); }
+    const gk=[]; for(const sg of [-1,1]){ const g=new THREE.Group(); const r=buildRacer({c:sg<0?'#C8102E':'#1E5AA8',ti:0,pcHex:'#f4f8fc',hcHex:'#f4f8fc'}); r.children.slice(-2).forEach(o=>{ if(o.geometry&&o.geometry.parameters&&o.geometry.parameters.depth>1.2) o.visible=false; }); g.add(r); g.scale.setScalar(1.35); g.position.set(sg*25,.2,0); g.rotation.y=sg<0?Math.PI/2:-Math.PI/2; G.add(g); gk.push(g); }
+    const puck=new THREE.Mesh(new THREE.CylinderGeometry(.22,.22,.1,10),dk); puck.position.y=.3; G.add(puck);
+    WORLD.rink={G,S:S.clone(),pl,gk,puck,hA,v:new THREE.Vector3()}; window.__rink=true; }
   // 🛷 sánkarská dráha (prianie z komentov)
   { const N=120, XS=[-6.5,-5,-4.2,-3,-1.5,0,1.5,3,4.2,5,6.5], YS=x=>{ const a=Math.abs(x); return a>=5?2.6:a>=4.2?2.2:a>=3?.9:a>=1.5?.2:0; }, V=new THREE.Vector3(), pp=[], ii=[], M=XS.length;
     for(let k=0;k<=N;k++){ const u=k/N; for(const x of XS){ sledAt(u,x,V); const c=sledAt(u,0); pp.push(V.x,c.y+YS(x)+.15,V.z); } if(k<N) for(let j=0;j<M-1;j++){ const a=k*M+j, b=a+M; ii.push(a,b,a+1, a+1,b,b+1); } }
@@ -1181,6 +1207,9 @@ function updateWorld(t, now){
   if (WORLD.bob){ const Q=WORLD.bob, df=Q.C.downFrac; for(const q of Q.carts){ const z=(t*.0105+q.ph)%1, s=z<.62?z/.62*df:df+(z-.62)/.38*(1-df); q.s=s; Q.C.getPointAt(s,Q.v1); Q.C.getPointAt((s+.0015)%1,Q.v2); q.g.position.set(Q.v1.x,Q.v1.y+.35,Q.v1.z); q.g.lookAt(Q.v2.x,Q.v2.y+.35,Q.v2.z); } }
   if (WORLD.bufet){ const B=WORLD.bufet; for(const q of B.steam){ const u=(t*.35+q.ph)%1; q.m.position.set(q.o.x,q.o.y+u*5,q.o.z); q.m.scale.setScalar(1+u*3); q.m.material.opacity=.7*(1-u); } for(const q of B.queue){ q.g.position.y=.5+Math.max(0,Math.sin(t*2.5+q.ph))*.15; } }
   if (WORLD.lodge){ const Q=WORLD.lodge; for(const q of Q.smoke){ const u=(t*.12+q.ph)%1; q.m.position.set(Q.chim.x+u*14,Q.chim.y+u*30,Q.chim.z+u*6); q.m.scale.setScalar(4+u*16); q.m.material.opacity=.75*(1-u); } for(const q of Q.guests){ q.g.position.y=2.2+Math.max(0,Math.sin(t*3+q.ph*9))*.25; } }
+  if (WORLD.rink){ const K=WORLD.rink; for(const p of K.pl){ const a=t*p.w+p.ph, x=p.cx+Math.cos(a)*p.ax, z=p.cz+Math.sin(a)*p.az; const xc=Math.max(-27,Math.min(27,x)), zc=Math.max(-13,Math.min(13,z)); p.g.position.set(xc,.2,zc); const vx=-Math.sin(a)*p.ax*p.w, vz=Math.cos(a)*p.az*p.w; p.g.rotation.y=Math.atan2(vx,vz); p.g.rotation.z=Math.sin(t*6+p.ph)*.08; }
+    const hold=Math.floor(t/2.6)%K.pl.length, nxt=(hold+3)%K.pl.length, f=(t%2.6)/2.6, A=K.pl[hold].g.position, Bp=K.pl[nxt].g.position; if(f<.6){ K.puck.position.set(A.x+Math.sin(K.pl[hold].g.rotation.y)*.9,.3,A.z+Math.cos(K.pl[hold].g.rotation.y)*.9); } else { const e=(f-.6)/.4; K.puck.position.set(A.x+(Bp.x-A.x)*e,.3,A.z+(Bp.z-A.z)*e); }
+    K.gk.forEach((g,i)=>{ g.position.z=Math.max(-1.4,Math.min(1.4,K.puck.position.z*.12+Math.sin(t*1.3+i)*.4)); }); }
   if (WORLD.fire){ const F=WORLD.fire, P=(t%48)/48, tr=F.truck, n=ROAD.length, K=Math.min(n-2,F.k0+40); let x,z,yaw=null, on=false;
     const roadAt=(f)=>{ const kf=F.k0+(K-F.k0)*f, i=Math.min(n-2,Math.floor(kf)), w=kf-i, A=ROAD[i], B=ROAD[i+1]; return [A.x+(B.x-A.x)*w, A.z+(B.z-A.z)*w, B.x-A.x, B.z-A.z]; };
     if(P<.12){ x=F.gate.x; z=F.gate.z; const R=ROAD[F.k0]; yaw=Math.atan2(R.x-x,R.z-z); }
@@ -3057,6 +3086,8 @@ async function startReel2(SC){
   SH.bspWide=(t,T,k)=>{ const S=WORLD.bsp; if(!S) return SH.evWide(t,T,k); return { p:evCl(S.SP((CP.swR||.4)+.03*k,CP.swL||-4,CP.swH||45)), q:S.SP(CP.swT||.6,0,CP.swQ||0) }; };
   SH.xc=(t,T,k)=>{ const X=WORLD.xc, u=(CP.xU0||.3)+.04*k, P=XC.at(u,CP.xO||-20), Q=XC.at(u+(CP.xT||.05),0); P.y=X.hA(P.x,P.z)+(CP.xH||12); Q.y=X.hA(Q.x,Q.z); return { p:P, q:Q }; };
   SH.xcRide=(t,T,k)=>{ const X=WORLD.xc; if(!X) return SH.xc(t,T,k); const g0=X.xs[CP.xI||0].g, P=g0.position.clone(), d=V(0,0,1).applyQuaternion(g0.quaternion); d.y=0; d.normalize(); const sd=V(-d.z,0,d.x); return { p:P.clone().addScaledVector(d,-(CP.xB||12)).addScaledVector(sd,CP.xS||.01).add(V(0,CP.xU||6,0)), q:P.clone().addScaledVector(d,14).add(V(0,1,0)) }; };
+  SH.rink=(t,T,k)=>{ const K=WORLD.rink; if(!K) return SH.crowdWide(t,T,k); const C=K.S, a=(CP.rkA||.8)+(CP.rkW||.14)*t, r=(CP.rkR||58)-12*k; const p=V(C.x+Math.cos(a)*r,0,C.z+Math.sin(a)*r); p.y=Math.max(K.hA(p.x,p.z),C.y)+(CP.rkH||24); return { p, q:C.clone().add(V(0,1,0)) }; };
+  SH.rinkLow=(t,T,k)=>{ const K=WORLD.rink; if(!K) return SH.crowdWide(t,T,k); K.G.updateMatrixWorld(true); const pz=K.puck.getWorldPosition(new THREE.Vector3()); const C=K.S, a=(CP.rlA||2.2)+(CP.rlW||.22)*t, r=(CP.rlR||24); const p=V(C.x+Math.cos(a)*r,C.y+(CP.rlH||4.5),C.z+Math.sin(a)*r); return { p, q:pz.clone().add(V(0,.8,0)) }; };
   SH.fire=(t,T,k)=>{ const F=WORLD.fire; if(!F) return SH.crowdWide(t,T,k); const C=F.S, R=ROAD[F.k0], a0=Math.atan2(R.z-C.z,R.x-C.x)+(CP.fA||.6), a=a0-.12*t*(CP.fW||1), Rr=(CP.fR||58)-10*k; const p=V(C.x+Math.cos(a)*Rr,0,C.z+Math.sin(a)*Rr); p.y=F.hA(p.x,p.z)+(CP.fH||32); return { p, q:C.clone().add(V(0,CP.fQ||10,0)) }; };
   SH.fireTruck=(t,T,k)=>{ const F=WORLD.fire; if(!F) return SH.crowdWide(t,T,k); const P=F.truck.position.clone(), d=V(Math.sin(F.truck.rotation.y),0,Math.cos(F.truck.rotation.y)), sd=V(-d.z,0,d.x); const p=P.clone().addScaledVector(d,CP.ftF||28).addScaledVector(sd,CP.ftS||12); p.y=F.hA(p.x,p.z)+(CP.ftU||7); return { p, q:P.clone().add(V(0,2.5,0)) }; };
   const sgP=(n,d)=>(curSeg&&curSeg[n]!=null)?curSeg[n]:(CP[n]!=null?CP[n]:d);
