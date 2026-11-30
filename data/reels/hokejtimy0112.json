@@ -35,19 +35,18 @@
   {
    "shot": "rinkTag",
    "tag": "juraj.slc_16",
-   "dist": 9,
-   "ang": 1.4,
+   "dist": 8,
    "cap": [
     "🔴 *ČERVENÍ*",
     "tréner @juraj.slc_16"
    ],
-   "y": 1400
+   "y": 1400,
+   "over": 1
   },
   {
    "shot": "rinkTag",
    "tag": "mervart.petr",
-   "dist": 9,
-   "ang": 1.4,
+   "dist": 8,
    "cap": [
     "🔵 *MODRÍ*",
     "tréner @mervart.petr"
@@ -57,7 +56,8 @@
     "mervart.petr",
     "Hokej trenér Modrích prosím ❤️"
    ],
-   "cy": 420
+   "cy": 420,
+   "over": 1
   },
   {
    "shot": "rinkTag",
