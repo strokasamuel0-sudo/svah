@@ -1,0 +1,108 @@
+{
+ "align": "cust",
+ "focus": "elca_novak",
+ "voice": "voice_hokejtimy0112",
+ "out": "reel_hokejtimy0112",
+ "boardN": 9122,
+ "goal": [
+  9500,
+  "Do klziska ⛸️"
+ ],
+ "sents": [
+  "Napísali ste hokej a farbu dresu. Tímy sú hotové!",
+  "Červených vedie tréner Juraj a v bráne stojí Pavol.",
+  "Modrí majú vlastného trénera aj brankára.",
+  "Na poriadok na ľade dohliadajú dvaja rozhodcovia.",
+  "Každý hráč má nad hlavou svoje meno.",
+  "Je nás deväťtisícstodvadsaťdva. Do klziska chýba už len tristosedemdesiatosem!",
+  "Chceš do tímu? Napíš do komentára hokej a farbu dresu."
+ ],
+ "segs": [
+  {
+   "shot": "rink",
+   "rkA": 1.2,
+   "cap": [
+    "🏒 *HOKEJOVÉ TÍMY*",
+    "sú hotové ✅"
+   ],
+   "y": 1400,
+   "comment": [
+    "cenda.slouka",
+    "Hokej červený pls ako dynamo Pardubice"
+   ],
+   "cy": 420
+  },
+  {
+   "shot": "rinkTag",
+   "tag": "juraj.slc_16",
+   "dist": 9,
+   "ang": 1.4,
+   "cap": [
+    "🔴 *ČERVENÍ*",
+    "tréner @juraj.slc_16"
+   ],
+   "y": 1400
+  },
+  {
+   "shot": "rinkTag",
+   "tag": "mervart.petr",
+   "dist": 9,
+   "ang": 1.4,
+   "cap": [
+    "🔵 *MODRÍ*",
+    "tréner @mervart.petr"
+   ],
+   "y": 1400,
+   "comment": [
+    "mervart.petr",
+    "Hokej trenér Modrích prosím ❤️"
+   ],
+   "cy": 420
+  },
+  {
+   "shot": "rinkTag",
+   "tag": "mikeska28_",
+   "dist": 9,
+   "cap": [
+    "🦓 *ROZHODCOVIA*",
+    "@mikeska28_ · @zajoooo_66"
+   ],
+   "y": 1400
+  },
+  {
+   "shot": "rinkLow",
+   "rlA": 3.4,
+   "cap": [
+    "tvoje *MENO* na ľade 🏒"
+   ],
+   "y": 1400
+  },
+  {
+   "shot": "evWide",
+   "cap": [
+    "*9 122* followerov",
+    "do ⛸️ *KLZISKA* už len 378"
+   ],
+   "y": 620,
+   "ov": "goal"
+  },
+  {
+   "shot": "rink",
+   "rkA": 3.6,
+   "cap": [
+    "Chceš do tímu? 🏒",
+    "napíš *HOKEJ + farbu dresu* 👇"
+   ],
+   "y": 1400
+  }
+ ],
+ "end": [
+  [
+   "Napíš *HOKEJ* 🏒",
+   "+ farbu dresu"
+  ],
+  [
+   "svahfollowerov.online · odkaz v bio"
+  ]
+ ]
+}
