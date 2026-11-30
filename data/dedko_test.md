@@ -27,12 +27,16 @@ Súhrn: unikátni ľudia (komentáre + DM), anketa zo stories (dodá Samuel), v�
 | 26. 11. 23:15 | 2 | 0 | **2** | 1 029 / 16 / 4 (po ~23 h) |
 | 28. 11. 04:25 | 2 | 0 | **2** | 1 158 / 16 / 4 (27. 11. žiadny beh; reel zastal) |
 | 29. 11. 03:00 | 2 | 0 | **2** | 1 268 / 17 / 4 |
+| 30. 11. 18:30 | 4 | 0 | **4** | 1 347 / 18 / 11 |
 
 ## Zoznam ľudí so záujmom (účet · kde · čo napísal · kedy)
 1. adam638933 · koment DgLq_KhNaXc · „Dedko“ · 26. 11. ~06:54
 2. iva_na542 · koment DgLq_KhNaXc · „Dedko“ · 26. 11. ~07:14
+3. majitel_hondi · koment DgLq_KhNaXc · „Dedko“ · 29.–30. 11.
+4. sofiaprobalova · koment DgLq_KhNaXc · „Dedko“ (6× ten istý koment) · 29.–30. 11.
 
 ## Iné reakcie / otázky / námietky
 - 26. 11.: pod DEDKO reelom ďalšie 2 komenty mimo témy (_r.majerech_ chce byť vedúci ratrakárov, kamika_kaja farba bundy). Žiadne otázky na cenu/doručenie. DM o kukle: 0.
 - 27.–28. 11.: žiadne nové DEDKO komenty ani DM. Pre porovnanie: ratrak reel (DgOJluNN-iw) 2 116 zhliadnutí / 54 ♥ / 10 komentov za rovnaký čas.
+- 29.–30. 11.: +2 (majitel_hondi, sofiaprobalova – tá napísala „Dedko“ 6×, rátaná raz). Bez otázok na cenu/veľkosť. DM 0. z0j90261 pod roly reelom: „Aj s kuklou“ (k lyžiarovi, nie DEDKO – nerátané).
 - 28.–29. 11.: 0 nových DEDKO komentov/DM. Roly reel (DgRRnayNpBA) medzitým 6 102 / 227 ♥ / 169 komentov.

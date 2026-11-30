@@ -460,3 +460,15 @@
 - 🟡 KUKLY: 0 nových. Objednávky s adresou 2 (l.lhotska 20 €, misa_cz77 – chýba meno), e_kov.acova – treba adresu.
 - ElevenLabs: ~5 900 kreditov.
 - POSLEDNÝ_KOMENT_TS: 2026-11-29T01:40:00Z
+
+## 30.11. ~17:50 – 19:00 – Samuel: nočný beh (za 29. 11.) + 2 videá
+- Chrome rozšírenie odpojené → práca cez vstavaný prehliadač Claude appky. IG svah.followerov ✅ (prepnuté bez hesla). **IG 9 094** (+44).
+- SYNC (komenty od 29.11. 01:40Z – 45): IBA followeri → roly: police +2 (lukasdurana2018, domiii3939), coach +3 (sofiaprobalova, vivien842231, jo_yuri_fanpage222 + `ROLE_CHIEF` „👑 HLAVNÁ TRÉNERKA SNOWBOARDU“), kids +1 (pajdavidlakova), ratrak +2 (jakubhaladej, kupsa.daniel), hotel +2 (luciiess_22 bufet, oficial_hotvath_ veliteľ chaty z DM), rescue mihalovicovaviktoria (záchranárka zvierat; zo sled), rozi.cek rescue → skuter, _benjamind_9 hotel → lyžiar (chcel sa lyžovať). Farby: henoreistetter červená, kocis728 biela + čierno-biele lyže, kubo_10_ čierna + modré gate, z0j90261 žltá, vikt_orie23 svietivo modrá, anna4389805 dúhová, tinanguyen6943 ružová. Z DM: krisb_oul, ladislavcerny321 (snowboard čierna), nikolka_zaoralova (snowboard baby pink). Lyžiari 3 325 · čakáreň 5 774.
+- Nefolloweri s prianím (bez „daj follow“ – anti-spam): petrikova_.m, matejloff (veliteľ hasičov), lianka15157, mata.svehlova, martin_krchnavy_prvt, muchalko_26, sami_pecho117 (učiť korčuľovať), tajemna_n, anickahauptmanova.
+- Nápady: maxo.opatrny – ľadový dom, kabínková lanovka pre viacerých; ladislavcerny321 – dvojsedačka; lesnickyfilip „majiteľ svahu“, popmatyas „vedoucí“.
+- DM: adrisaaaeq (chce byť vo videu) → je v roly3011 ✅ odpísané; oficial_hotvath_ veliteľ chaty ✅; žiadosti prijaté + odpísané: krisb_oul, ladislavcerny321, nikolka_zaoralova. Přemek (promo) neprijaté, voj.tik1045 zdieľanie – bez odpovede.
+- 🏒 NOVÉ NA WEBE (beta): **Večerný hokej** – víťaz hlasovania DgI7kHrtMRt (17 : 6 : 6). Ľadová plocha 60×30 so svetlami, mantinelmi, bránkami, 10 hráčov červení/modrí + 2 brankári, puk sa prihráva; tabuľa „🏒 VEČERNÝ HOKEJ“. Umiestnenie ROAD k=.79, odstup 110 m (prvá verzia pri .16 kolidovala s Kotvou). Reel zábery SH.rink, SH.rinkLow.
+- 🎬 REEL `hokej3011` (23,6 s) a `roly3011` (26,6 s) vyrenderované – **BEZ HLASU** (ElevenLabs vo vstavanom prehliadači = iný účet, 10 kreditov). Titulky + hudba.
+- 🧓 DEDKO: **4** (+ majitel_hondi, sofiaprobalova), DM 0; reel 1 347 / 18 / 11.
+- 🟡 KUKLY: 0 nových objednávok. Stále: misa_cz77 chýba meno, e_kov.acova treba adresu.
+- POSLEDNÝ_KOMENT_TS: 2026-11-30T17:20:00Z
