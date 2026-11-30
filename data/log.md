@@ -468,7 +468,11 @@
 - Nápady: maxo.opatrny – ľadový dom, kabínková lanovka pre viacerých; ladislavcerny321 – dvojsedačka; lesnickyfilip „majiteľ svahu“, popmatyas „vedoucí“.
 - DM: adrisaaaeq (chce byť vo videu) → je v roly3011 ✅ odpísané; oficial_hotvath_ veliteľ chaty ✅; žiadosti prijaté + odpísané: krisb_oul, ladislavcerny321, nikolka_zaoralova. Přemek (promo) neprijaté, voj.tik1045 zdieľanie – bez odpovede.
 - 🏒 NOVÉ NA WEBE (beta): **Večerný hokej** – víťaz hlasovania DgI7kHrtMRt (17 : 6 : 6). Ľadová plocha 60×30 so svetlami, mantinelmi, bránkami, 10 hráčov červení/modrí + 2 brankári, puk sa prihráva; tabuľa „🏒 VEČERNÝ HOKEJ“. Umiestnenie ROAD k=.79, odstup 110 m (prvá verzia pri .16 kolidovala s Kotvou). Reel zábery SH.rink, SH.rinkLow.
-- 🎬 REEL `hokej3011` (23,6 s) a `roly3011` (26,6 s) vyrenderované – **BEZ HLASU** (ElevenLabs vo vstavanom prehliadači = iný účet, 10 kreditov). Titulky + hudba.
+- Commity cez Chrome (Samuel ho zapol): web + dáta + reel skripty.
+- 🎬 REEL `hokej3011` ZVEREJNENÝ (DgX_wOBtCKU, 30 s, hlas Brian, Pôvodné): hlasovanie 17:6:6 → nové ihrisko → červení vs modrí → 9 094 / klzisko pri 9 500 → „napíš HOKEJ + farbu dresu“. POPIS overený cez API ✅. Hlasovanie DgI7kHrtMRt UZAVRETÉ.
+- 🎬 REEL `roly3011` ZVEREJNENÝ (DgYAE_7NSFy, 28 s, hlas Brian): hlavná trénerka snowboardu, adrisaaaeq, polícia +2, veliteľ chaty, záchranárka zvierat → „chýbaš tu?“. POPIS overený cez API ✅.
+- Pozn.: vo vstavanom prehliadači Claude appky je iný ElevenLabs účet (10 kreditov) a GitHub tam nie je prihlásený – používať Chrome.
+- ElevenLabs (Chrome): ~5 370 kreditov.
 - 🧓 DEDKO: **4** (+ majitel_hondi, sofiaprobalova), DM 0; reel 1 347 / 18 / 11.
 - 🟡 KUKLY: 0 nových objednávok. Stále: misa_cz77 chýba meno, e_kov.acova treba adresu.
 - POSLEDNÝ_KOMENT_TS: 2026-11-30T17:20:00Z
