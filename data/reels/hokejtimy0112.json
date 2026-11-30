@@ -35,7 +35,7 @@
   {
    "shot": "rinkTag",
    "tag": "juraj.slc_16",
-   "dist": 8,
+   "dist": 13,
    "cap": [
     "🔴 *ČERVENÍ*",
     "tréner @juraj.slc_16"
@@ -46,7 +46,7 @@
   {
    "shot": "rinkTag",
    "tag": "mervart.petr",
-   "dist": 8,
+   "dist": 13,
    "cap": [
     "🔵 *MODRÍ*",
     "tréner @mervart.petr"
@@ -71,11 +71,12 @@
   },
   {
    "shot": "rinkLow",
-   "rlA": 3.4,
+   "rlA": 0.5,
    "cap": [
     "tvoje *MENO* na ľade 🏒"
    ],
-   "y": 1400
+   "y": 1400,
+   "rel": 1
   },
   {
    "shot": "evWide",
