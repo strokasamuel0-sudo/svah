@@ -476,3 +476,17 @@
 - 🧓 DEDKO: **4** (+ majitel_hondi, sofiaprobalova), DM 0; reel 1 347 / 18 / 11.
 - 🟡 KUKLY: 0 nových objednávok. Stále: misa_cz77 chýba meno, e_kov.acova treba adresu.
 - POSLEDNÝ_KOMENT_TS: 2026-11-30T17:20:00Z
+
+## 1.12. ~00:40 – 01:00 – Samuel: nočný beh
+- Chrome ✅, IG svah.followerov ✅. **IG 9 122** (+26 od 18:00).
+- 🔥 Hokej reel DgX_wOBtCKU za 6 h: 2 696 / 83 ♥ / 42 komentov – takmer všetko „hokej + farba“. Roly 3 (DgYAE_7NSFy): 1 314 / 37 / 25.
+- 🏒 HOKEJOVÉ TÍMY (nové `DATA.hokej` vo followers.json; na webe mená nad hráčmi, brankári, tréneri pri striedačke, 2 rozhodcovia v pruhovanom): 🔴 červení cenda.slouka, missiak18, brankokere, el.hermii, juraj_alexi, stepanhokejsta_10, prostehokejista, figi.hockey.boy66 · brána pavolbilik · tréner juraj.slc_16 · lavička patasek_t, marakrat2. 🔵 modrí adrisaaaeq, kry_1_bk, drtic_gladiatoru, mirko53264, ninafoffova, _ssamuel_7, 200iq_botman, michnakova_z · brána domikprasil · tréner mervart.petr. 🦓 rozhodcovia mikeska28_, zajoooo_66. Na ľade max. 6 hráčov/tím (ďalší čakajú).
+- Nefolloweri s hokejom (bez „daj follow“ – anti-spam; v popise reelu „musíš nás sledovať“): simon_safranek_official, tobiasstrelec, petr.ch9, oil_ham13, m_o_n_v_e_l_33_g, davidgri15, _nata1ka_.8, erikcizmarik, simonrusin568, coufal.milan, d.elias_.4, zinu_ska, se._.bi._.no._.oo27, dejvit12334david, viliam_viglasky, kub4j2, planciskoo_21, oliver_ber77 (+ sebo.herud_18 snehuliak, martinek.551 snowpark, adellaondrejkova čašníčka, dalibor_.9 hádzaná).
+- Roly: lift +2 (dos1k2026, eliska.dzurikova), dj lietajuci_blazon, ratrak kamen__17, rescue +3 (tami030716 zvieratá, kapibara_piko, jakub___dolezal trejly), coach +5 (anna4389805, leusek_annusek, vanesskatomsickova modrá, jakozekajko snowboard čierna, nela_l30 z DM), kids ema_prutkayova, hotel jakub.kubo2013 (reštaurácia, čierna), fire adam417164. Farby: jonassavara50 ružová, _ta_ja_znam_ oranžová vesta. Lyžiari 3 346 · čakáreň 5 763.
+- Čaká: viktoriafranekova krasokorčuliarka (klzisko), hrivnak_martin freestyle, sofiaprobalova „2. hlavná trénerka“, miklovict bicykel, adrisaaaeq nápad lanovka.
+- DM: kry_1_bk (modrý tím) odpísané; nela_l30 – chce byť trénerka + vo videu + klzisko → coach, sľúbené v najbližšom roly reeli ⚠️; Adriana/Ladislav – len reakcia/poďakovanie. Žiadosti: len Přemek (promo, neprijaté).
+- 🎬 REEL `hokejtimy0112` ZVEREJNENÝ (DgYoZ_DthfU, 29,5 s, hlas Brian): tímy hotové → červení (tréner juraj.slc_16) → modrí (mervart.petr) → rozhodcovia → mená na ľade → 9 122 / klzisko 378 → „napíš HOKEJ + farbu“. POPIS overený cez API ✅. Nové zábery SH.rinkTag (tag, over=cez rameno), rinkLow rel.
+- 🧓 DEDKO: 4, DM 0; reel 1 376 / 18 / 11. Vyhodnotenie 3. 12.
+- 🟡 KUKLY: 0 nových. misa_cz77 chýba meno, e_kov.acova treba adresu.
+- ElevenLabs: ~4 970 kreditov.
+- POSLEDNÝ_KOMENT_TS: 2026-11-30T23:40:00Z

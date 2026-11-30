@@ -28,6 +28,7 @@ Súhrn: unikátni ľudia (komentáre + DM), anketa zo stories (dodá Samuel), v�
 | 28. 11. 04:25 | 2 | 0 | **2** | 1 158 / 16 / 4 (27. 11. žiadny beh; reel zastal) |
 | 29. 11. 03:00 | 2 | 0 | **2** | 1 268 / 17 / 4 |
 | 30. 11. 18:30 | 4 | 0 | **4** | 1 347 / 18 / 11 |
+| 1. 12. 01:00 | 4 | 0 | **4** | 1 376 / 18 / 11 |
 
 ## Zoznam ľudí so záujmom (účet · kde · čo napísal · kedy)
 1. adam638933 · koment DgLq_KhNaXc · „Dedko“ · 26. 11. ~06:54
