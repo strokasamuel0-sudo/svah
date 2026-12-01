@@ -490,3 +490,17 @@
 - 🟡 KUKLY: 0 nových. misa_cz77 chýba meno, e_kov.acova treba adresu.
 - ElevenLabs: ~4 970 kreditov.
 - POSLEDNÝ_KOMENT_TS: 2026-11-30T23:40:00Z
+
+## 1.12. ~22:55 – 23:40 – Samuel: večerný beh
+- Chrome ✅ (po chvíli). IG svah.followerov ✅. **IG 9 191** (+69 za deň).
+- Výkon: hokej tímy DgYoZ_DthfU 3 005 / 71 ♥ / 65 komentov, roly 3 DgYAE_7NSFy 2 465 / 80 / 53, hokej DgX_wOBtCKU 4 181 / 146 / 74.
+- SYNC (komenty od 30.11. 23:40Z – 136): 🏒 HOKEJ +39 followerov (červení 24, modrí 31 hráčov spolu). Na webe teraz **striedanie zostáv** (6 hráčov/tím na ľade, mení sa každých 40 s → ukáže sa každý), asistenti trénerov (🔴 kocis728, z0j90261 · 🔵 ninafoffova, albertpodskalsky), 3. rozhodca maty_s_11, náhradní brankári chochlikjakub, nicolas_vomacka09, bucci_1994, honza_max_007.
+- Roly: mascot b_adinaa5, coach +6 (lilizambojova, guliojunior, l.lhotska, hajduckovanatalka svetloružová, nikolka_zaoralova z DM, nela_l30), lift miki_on_bike, fire youtubeaxekein (tyrkysová), police milanko2432, rescue estulinek (útulok), hotel magdalenasyncakova (kuchárka), kids lili2413749, snow honza_oblock (opravár budov), ratrak matessrubar (opravár rolby, dúhová) + domin9k_8k, skuter __martin_pavlik__ (fialová). Lyžiari 3 391 · čakáreň 5 748.
+- Nefolloweri s hokejom/rolou ~30 (bez „daj follow“ – anti-spam).
+- Čaká/nápady: annabellka2014 vedúca, simon.pessel stavať kamene, romanecka_2290 dvojposchodová chatka s karolinamelisova, goatinho_a lanovka + číslo 68, stepanek.v235 zelený tím, lusovska.e masérka hokejistov, m.luscik_15 „lavína“, juraj.slc_16 píše „deň 3“ – už JE tréner červených.
+- DM: nikolka_zaoralova lektorka snowboardu ✅ odpísané; Nelka „ďakujem“. Žiadosti: len Přemek (promo).
+- ElevenLabs: hlas bol prepnutý na Jessica (iná session – Roblox) → vrátený na **Brian** ✅. ~2 700 kreditov.
+- 🎬 REEL `roly0112` ZVEREJNENÝ (DgbCGxfNiHV, 33 s, hlas Brian; 2× zlyhalo na IG THROTTLING_ERROR, 3. pokus OK): kolo 4 – nela_l30 trénerka (splnený sľub), b_adinaa5 maskot, hasič v tyrkysovej, hokej +39 so striedaním, 9 191 / klzisko 309. POPIS overený cez API ✅.
+- 🧓 DEDKO: 4, DM 0; reel 1 417 / 19 / 11. Vyhodnotenie zajtra 3. 12.
+- 🟡 KUKLY: 0 nových. misa_cz77 chýba meno, e_kov.acova treba adresu.
+- POSLEDNÝ_KOMENT_TS: 2026-12-01T22:00:00Z
