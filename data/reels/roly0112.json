@@ -1,0 +1,116 @@
+{
+ "align": "cust",
+ "focus": "elca_novak",
+ "voice": "voice_roly0112",
+ "out": "reel_roly0112",
+ "boardN": 9191,
+ "goal": [
+  9500,
+  "Do klziska ⛸️"
+ ],
+ "sents": [
+  "Splnené priania, kolo štyri! Píšete, čím chcete byť, a my to plníme.",
+  "Nelka je od dnes trénerka, presne ako sme sľúbili.",
+  "Svah má nového maskota.",
+  "Hasiči majú posilu v tyrkysovej bunde.",
+  "A do hokeja sa prihlásilo takmer štyridsať ďalších hráčov! Striedajú sa v zostavách.",
+  "Je nás deväťtisícstodeväťdesiatjeden. Do klziska chýba už len tristodeväť!",
+  "Chýbaš tu? Napíš do komentára, čím chceš byť."
+ ],
+ "segs": [
+  {
+   "shot": "crowdWide",
+   "cap": [
+    "*SPLNENÉ* priania ✅",
+    "kolo 4"
+   ],
+   "y": 1400
+  },
+  {
+   "shot": "tagCam",
+   "tag": "nela_l30",
+   "dist": 12,
+   "cap": [
+    "@nela_l30",
+    "🎿 *TRÉNERKA*"
+   ],
+   "y": 1400,
+   "comment": [
+    "nela_l30",
+    "chcela by som byť na videu aaaa chcem byť trénerka"
+   ],
+   "cy": 420
+  },
+  {
+   "shot": "tagCam",
+   "tag": "b_adinaa5",
+   "dist": 12,
+   "cap": [
+    "@b_adinaa5",
+    "🐾 *MASKOT* svahu"
+   ],
+   "y": 1400,
+   "comment": [
+    "b_adinaa5",
+    "Já bych chtěla být maskot jakéhokoliv zvířete prosim❤️"
+   ],
+   "cy": 420
+  },
+  {
+   "shot": "tagCam",
+   "tag": "youtubeaxekein",
+   "dist": 13,
+   "cap": [
+    "@youtubeaxekein",
+    "🚒 *HASIČ* v tyrkysovej"
+   ],
+   "y": 1400,
+   "comment": [
+    "youtubeaxekein",
+    "Hasičom tyrkisovú"
+   ],
+   "cy": 420
+  },
+  {
+   "shot": "rinkTag",
+   "tag": "mirko53264",
+   "dist": 9,
+   "cap": [
+    "🏒 *HOKEJ* +39 hráčov",
+    "striedajú sa v zostavách"
+   ],
+   "y": 1400,
+   "comment": [
+    "mirko53264",
+    "Ukáž ma vo videu prosím🙏🏼"
+   ],
+   "cy": 420
+  },
+  {
+   "shot": "evWide",
+   "cap": [
+    "*9 191* followerov",
+    "do ⛸️ *KLZISKA* už len 309"
+   ],
+   "y": 620,
+   "ov": "goal"
+  },
+  {
+   "shot": "lodge",
+   "cap": [
+    "Chýbaš tu? 👀",
+    "napíš *čím chceš byť* 👇"
+   ],
+   "y": 1400
+  }
+ ],
+ "end": [
+  [
+   "Napíš *čím chceš byť* 👇",
+   "+ farbu bundy"
+  ],
+  [
+   "svahfollowerov.online · odkaz v bio"
+  ]
+ ]
+}
