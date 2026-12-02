@@ -30,6 +30,7 @@ Súhrn: unikátni ľudia (komentáre + DM), anketa zo stories (dodá Samuel), v�
 | 30. 11. 18:30 | 4 | 0 | **4** | 1 347 / 18 / 11 |
 | 1. 12. 01:00 | 4 | 0 | **4** | 1 376 / 18 / 11 |
 | 1. 12. 23:10 | 4 | 0 | **4** | 1 417 / 19 / 11 |
+| 2. 12. 22:45 (záver) | 4 | 0 | **4** | 1 442 / 19 / 11 |
 
 ## Zoznam ľudí so záujmom (účet · kde · čo napísal · kedy)
 1. adam638933 · koment DgLq_KhNaXc · „Dedko“ · 26. 11. ~06:54
@@ -42,3 +43,10 @@ Súhrn: unikátni ľudia (komentáre + DM), anketa zo stories (dodá Samuel), v�
 - 27.–28. 11.: žiadne nové DEDKO komenty ani DM. Pre porovnanie: ratrak reel (DgOJluNN-iw) 2 116 zhliadnutí / 54 ♥ / 10 komentov za rovnaký čas.
 - 29.–30. 11.: +2 (majitel_hondi, sofiaprobalova – tá napísala „Dedko“ 6×, rátaná raz). Bez otázok na cenu/veľkosť. DM 0. z0j90261 pod roly reelom: „Aj s kuklou“ (k lyžiarovi, nie DEDKO – nerátané).
 - 28.–29. 11.: 0 nových DEDKO komentov/DM. Roly reel (DgRRnayNpBA) medzitým 6 102 / 227 ♥ / 169 komentov.
+
+## VÝSLEDOK (2.–3. 12. 2026)
+- Unikátni záujemcovia: **4** (komenty 4 – adam638933, iva_na542, majitel_hondi, sofiaprobalova; DM 0).
+- Reel DgLq_KhNaXc: 1 442 zhliadnutí / 19 ♥ / 11 komentov (najslabší reel obdobia; porovnanie: roly 6 664, hokej 4 273).
+- Otázky/námietky: žiadne (nikto sa nepýtal na cenu, veľkosť ani doručenie).
+- Anketa zo stories: nedodaná.
+- **Odporúčanie: pod 5 → KONČÍME test DEDKO.** Dopyt sa nepotvrdil; komunita reaguje na roly/hokej/priania, nie na merch.

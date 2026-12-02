@@ -511,3 +511,14 @@
 - Oprava: oli24_17 bol omylom na sánkach (typ auto) → lyžiar (chcel „Lyžiarom chcem byť“).
 - ⚠️ Render sa zasekával na 99 % – príčina: IndexedDB „Failed to write blobs (IOError)“ → plný disk / úložisko v Chrome. Zmazané staré reel_/voice_ z IDB (~550 MB). Do index/beta pridaná poistka (timeout pri flush, ?sw = softvérový kóder).
 - ElevenLabs ~2 380 kreditov; v appke vyskakuje „low on credits / upgrade“.
+
+## 2.12. ~22:25 – 23:00 – Samuel: nočný beh
+- IG **9 214**. Výkon: NPC reel Dgc03hWNkca 2 089 / 38 / 18 za 7 h (rovnaké tempo ako roly); roly 4 DgbCGxfNiHV 1 970 / 57 / 38.
+- SYNC (komenty od 1.12. 22:00Z – 64): hokej +6 (🔴 adam.bulko, dominikvavrik_, martin.boublik, richardpetrvach, mates.ofc777 · 🔵 petob10), asistent červených lukaslesko999 (na webe teraz až 3 asistenti/tím). Roly: dj +3 (_kubaku_official, olinos402, zinu_ska speváčka), coach +3 (emilytoufarova, k_kluvancova, _saskapokrivcakova_ hip-hop), rescue +2 (vydurek, eliska_obermannova vrtuľník žltá prilba), ratrak kepenamilan (červená), police +2 (adam417164 → z fire, dole.zelfilip security), hotel +2 (julius_mihalik67, e1m3a1 požičovňa), sled matylda.poloczkova (zelená, chce koňa do bobov), mascot andyrevak (splašený pes). Farby: fandaaaa zlatá (bunda+prilba+lyže), dominikcernybracho Batman čierna, kubo_10_/fila_vasek2 modrá, sujapet/ladisek_13/alex_kosec/lukasvodick.a čierna, laura.ulicna369 fialová, lilizambojova svetlozelená, adrisaaaeq ružová. Lyžiari 3 411 · čakáreň 5 745.
+- Nápady: h.a.j.q_ nová lanovka, _m4rt1neeeqq stolný tenis, simon.pessel kamene, annabellka2014 vedúca (3. raz), klary_kk22 krasokorčuliarka (NF).
+- DM: nosal_matej → hokej červení ✅ odpísané; Nelka poďakovanie za video. Žiadosti: fajne_zabak (zdieľaný reel), #koenigsengg# (videočet) – neprijaté.
+- 🎬 REEL `sialene0212` ZVEREJNENÝ (Dgdix75tZ3H, 27 s, hlas Brian): šialené priania – zlatá výbava (focus Fanda), Batman, vrtuľník, kôň do bobov „pracujeme“ → „tvoje najšialenejšie prianie?“. POPIS overený ✅. Pozn.: tagCam na bežného lyžiara môže trafiť jazdu na vleku (iný model) → na lyžiarov používať focus+cust.
+- 🧓 DEDKO – ZÁVER: 4 záujemcovia, DM 0 → **pod 5 → odporúčanie ukončiť** (data/dedko_test.md).
+- 🟡 KUKLY: 0 nových. misa_cz77 chýba meno, e_kov.acova treba adresu.
+- ElevenLabs ~2 050 kreditov.
+- POSLEDNÝ_KOMENT_TS: 2026-12-02T21:30:00Z
