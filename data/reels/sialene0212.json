@@ -1,6 +1,6 @@
 {
  "align": "cust",
- "focus": "elca_novak",
+ "focus": "fandaaaaaaaaaaaaaa_p",
  "voice": "voice_sialene0212",
  "out": "reel_sialene0212",
  "boardN": 9214,
@@ -26,9 +26,7 @@
    "y": 1400
   },
   {
-   "shot": "tagCam",
-   "tag": "fandaaaaaaaaaaaaaa_p",
-   "dist": 10,
+   "shot": "cust",
    "cap": [
     "👑 *ZLATÁ* výbava",
     "lyže, palice aj prilba"
@@ -41,9 +39,7 @@
    "cy": 420
   },
   {
-   "shot": "tagCam",
-   "tag": "dominikcernybracho",
-   "dist": 10,
+   "shot": "crowdClose",
    "cap": [
     "🦇 *BATMAN*",
     "lyžuje medzi nami"
