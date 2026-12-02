@@ -2903,17 +2903,17 @@ async function startReel(){
       const ad=new AudioData({format:'f32-planar',sampleRate:SR,numberOfFrames:n,numberOfChannels:2,timestamp:Math.round(i/SR*1e6),data:d}); aenc.encode(ad); ad.close(); }
     await aenc.flush(); }
   const venc=new VideoEncoder({output:(c,m)=>muxer.addVideoChunk(c,m), error:e=>{ encErr=e; }});
-  venc.configure({codec:vcodec,width:W,height:H2,bitrate:9e6,framerate:FPS,avc:{format:'avc'}});
+  venc.configure({codec:vcodec,width:W,height:H2,bitrate:9e6,framerate:FPS,avc:{format:'avc'},hardwareAcceleration:params.has('sw')?'prefer-software':'no-preference'});
   const NF=Math.round(DUR*FPS);
   for(let f=0;f<NF;f++){
     const t=f/FPS; renderFrame(t);
     const vf=new VideoFrame(cv2,{timestamp:Math.round(t*1e6),duration:Math.round(1e6/FPS)});
     venc.encode(vf,{keyFrame:f%60===0}); vf.close();
-    while(venc.encodeQueueSize>4) await new Promise(r=>setTimeout(r,4));
+    { let w=0; while(venc.encodeQueueSize>4&&w<2500){ await new Promise(r=>setTimeout(r,4)); w++; } }
     if(f%15===0){ say('Renderujem video… '+Math.round(f/NF*100)+' %'); await new Promise(r=>setTimeout(r,0)); }
     if(encErr){ say('Chyba kódovania: '+encErr.message); return; }
   }
-  await venc.flush(); muxer.finalize();
+  say('Dokončujem…'); await Promise.race([venc.flush(),new Promise(r=>setTimeout(r,15000))]); muxer.finalize();
   const blob=new Blob([muxer.target.buffer],{type:'video/mp4'});
   await dbPut(SC.out,blob);
   window.__reelInfo={size:blob.size,dur:DUR,frames:NF,codec:vcodec};
@@ -3390,17 +3390,17 @@ async function startReel2(SC){
       const ad=new AudioData({format:'f32-planar',sampleRate:SR,numberOfFrames:n,numberOfChannels:2,timestamp:Math.round(i/SR*1e6),data:d}); aenc.encode(ad); ad.close(); }
     await aenc.flush(); }
   const venc=new VideoEncoder({output:(c,m)=>muxer.addVideoChunk(c,m), error:e=>{ encErr=e; }});
-  venc.configure({codec:vcodec,width:W,height:H2,bitrate:9e6,framerate:FPS,avc:{format:'avc'}});
+  venc.configure({codec:vcodec,width:W,height:H2,bitrate:9e6,framerate:FPS,avc:{format:'avc'},hardwareAcceleration:params.has('sw')?'prefer-software':'no-preference'});
   const NF=Math.round(DUR*FPS);
   for(let f=0;f<NF;f++){
     const t=f/FPS; renderFrame(t);
     const vf=new VideoFrame(cv2,{timestamp:Math.round(t*1e6),duration:Math.round(1e6/FPS)});
     venc.encode(vf,{keyFrame:f%60===0}); vf.close();
-    while(venc.encodeQueueSize>4) await new Promise(r=>setTimeout(r,4));
+    { let w=0; while(venc.encodeQueueSize>4&&w<2500){ await new Promise(r=>setTimeout(r,4)); w++; } }
     if(f%15===0){ say('Renderujem video… '+Math.round(f/NF*100)+' %'); await new Promise(r=>setTimeout(r,0)); }
     if(encErr){ say('Chyba kódovania: '+encErr.message); return; }
   }
-  await venc.flush(); muxer.finalize();
+  say('Dokončujem…'); await Promise.race([venc.flush(),new Promise(r=>setTimeout(r,15000))]); muxer.finalize();
   const blob=new Blob([muxer.target.buffer],{type:'video/mp4'});
   await dbPut(SC.out,blob);
   window.__reelInfo={size:blob.size,dur:DUR,frames:NF,codec:vcodec};
