@@ -1,0 +1,104 @@
+{
+ "align": "cust",
+ "focus": "elca_novak",
+ "voice": "voice_sialene0212",
+ "out": "reel_sialene0212",
+ "boardN": 9214,
+ "goal": [
+  9500,
+  "Do klziska ⛸️"
+ ],
+ "sents": [
+  "Píšete mi čoraz šialenejšie priania. A ja ich plním.",
+  "Fanda chcel zlaté lyže, zlaté palice a zlatú prilbu. Má ich.",
+  "Batman už lyžuje medzi nami.",
+  "Eliška lieta s horskou službou vo vrtuľníku. V žltej prilbe.",
+  "A Matylda chce koňa zapriahnutého do bobov. Na tom ešte pracujeme.",
+  "Aké je tvoje najšialenejšie prianie? Napíš ho do komentára."
+ ],
+ "segs": [
+  {
+   "shot": "crowdWide",
+   "cap": [
+    "*ŠIALENÉ* priania 😂",
+    "a my ich plníme"
+   ],
+   "y": 1400
+  },
+  {
+   "shot": "tagCam",
+   "tag": "fandaaaaaaaaaaaaaa_p",
+   "dist": 10,
+   "cap": [
+    "👑 *ZLATÁ* výbava",
+    "lyže, palice aj prilba"
+   ],
+   "y": 1400,
+   "comment": [
+    "fandaaaaaaaaaaaaaa_p",
+    "Mohl bych prosím místo helmi zlatou korunu a hůlky a lyže bych chťel mít taky zlatý"
+   ],
+   "cy": 420
+  },
+  {
+   "shot": "tagCam",
+   "tag": "dominikcernybracho",
+   "dist": 10,
+   "cap": [
+    "🦇 *BATMAN*",
+    "lyžuje medzi nami"
+   ],
+   "y": 1400,
+   "comment": [
+    "dominikcernybracho",
+    "Batman prosimmmm jaaaaaaa mam flw prosim 😍"
+   ],
+   "cy": 420
+  },
+  {
+   "shot": "tagCam",
+   "tag": "eliska_obermannova",
+   "dist": 13,
+   "cap": [
+    "🚁 *VRTUĽNÍK*",
+    "horská služba, žltá prilba"
+   ],
+   "y": 1400,
+   "comment": [
+    "eliska_obermannova",
+    "Můžu prosím bejt horská služba na vrtulníku žluta helma"
+   ],
+   "cy": 420
+  },
+  {
+   "shot": "bobTop",
+   "cap": [
+    "🐴 kôň do *BOBOV*?",
+    "na tom ešte pracujeme 😅"
+   ],
+   "y": 1400,
+   "comment": [
+    "matylda.poloczkova",
+    "Muzu tam byt prosim z konem zaprahnutym za bobama 😍"
+   ],
+   "cy": 420
+  },
+  {
+   "shot": "lodge",
+   "cap": [
+    "Tvoje *najšialenejšie* prianie? 👇",
+    "napíš ho do komentu"
+   ],
+   "y": 1400
+  }
+ ],
+ "end": [
+  [
+   "Napíš *šialené prianie* 👇",
+   "+ daj follow"
+  ],
+  [
+   "svahfollowerov.online · odkaz v bio"
+  ]
+ ]
+}
