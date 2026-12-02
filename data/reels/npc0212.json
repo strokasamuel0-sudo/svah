@@ -1,0 +1,87 @@
+{
+ "align": "cust",
+ "focus": "oli24_17",
+ "voice": "voice_npc0212",
+ "out": "reel_npc0212",
+ "boardN": 9207,
+ "goal": [
+  9500,
+  "Do klziska ⛸️"
+ ],
+ "sents": [
+  "Tento lyžiar nie je postavička z hry. Je to skutočný človek.",
+  "Včera mi napísal jeden jediný komentár.",
+  "A dnes tu lyžuje so svojím menom.",
+  "Lenže nie je tu sám.",
+  "Každý jeden z týchto bodov je skutočný človek, ktorý ma sleduje.",
+  "Je ich už deväťtisícdvesto.",
+  "Daj follow, napíš do komentára farbu bundy a zajtra tu lyžuješ aj ty."
+ ],
+ "segs": [
+  {
+   "shot": "cust",
+   "cap": [
+    "Toto *NIE JE* NPC 👀"
+   ],
+   "y": 1400
+  },
+  {
+   "shot": "cust",
+   "cap": [
+    "napísal *1 komentár*…"
+   ],
+   "y": 1400,
+   "comment": [
+    "oli24_17",
+    "Lyžiarom chcem byť"
+   ],
+   "cy": 420
+  },
+  {
+   "shot": "custSide",
+   "cap": [
+    "…a dnes tu *LYŽUJE* 🎿",
+    "@oli24_17"
+   ],
+   "y": 1400
+  },
+  {
+   "shot": "custSide",
+   "cap": [
+    "lenže nie je tu *sám*…"
+   ],
+   "y": 1400
+  },
+  {
+   "shot": "crane",
+   "cap": [
+    "každá bodka = *1 skutočný človek*"
+   ],
+   "y": 1400
+  },
+  {
+   "shot": "aerial",
+   "cap": [
+    "*9 200* ľudí 🤯"
+   ],
+   "y": 1400
+  },
+  {
+   "shot": "aerial",
+   "cap": [
+    "Daj *FOLLOW* + napíš farbu bundy 👇",
+    "zajtra lyžuješ aj ty"
+   ],
+   "y": 1400
+  }
+ ],
+ "end": [
+  [
+   "Daj *FOLLOW* 👇",
+   "napíš farbu bundy"
+  ],
+  [
+   "svahfollowerov.online · odkaz v bio"
+  ]
+ ]
+}
