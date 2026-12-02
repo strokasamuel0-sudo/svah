@@ -504,3 +504,10 @@
 - 🧓 DEDKO: 4, DM 0; reel 1 417 / 19 / 11. Vyhodnotenie zajtra 3. 12.
 - 🟡 KUKLY: 0 nových. misa_cz77 chýba meno, e_kov.acova treba adresu.
 - POSLEDNÝ_KOMENT_TS: 2026-12-01T22:00:00Z
+
+## 2.12. ~15:15 – 16:00 – Samuel: špeciálne video na prilákanie nových ľudí
+- Nový formát (nie „splnené priania“): **„Toto NIE JE NPC“** – kamera za @oli24_17 (žltá bunda) → jeho reálny komentár → „lenže nie je tu sám“ → crane/aerial reveal celého svahu → „9 200 ľudí“ → „daj follow + napíš farbu bundy, zajtra lyžuješ aj ty“. Cieľ: cudzí človek bez kontextu.
+- 🎬 REEL `npc0212` ZVEREJNENÝ (Dgc03hWNkca, 26 s, hlas Brian). POPIS overený cez API ✅. IG 9 208.
+- Oprava: oli24_17 bol omylom na sánkach (typ auto) → lyžiar (chcel „Lyžiarom chcem byť“).
+- ⚠️ Render sa zasekával na 99 % – príčina: IndexedDB „Failed to write blobs (IOError)“ → plný disk / úložisko v Chrome. Zmazané staré reel_/voice_ z IDB (~550 MB). Do index/beta pridaná poistka (timeout pri flush, ?sw = softvérový kóder).
+- ElevenLabs ~2 380 kreditov; v appke vyskakuje „low on credits / upgrade“.
