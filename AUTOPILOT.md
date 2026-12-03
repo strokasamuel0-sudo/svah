@@ -8,6 +8,20 @@ Samuel (majiteľ @svah.followerov) chce, aby projekt bežal **úplne sám**. Pla
 - Píš po slovensky, hravo, krátko. Žiadne klamstvá o počtoch: čísla ber z dát.
 - Každý beh na konci zapíš do `data/log.md` (commit), aby ďalší beh vedel, čo už vyšlo.
 
+## 🎮 ROBLOX + SVAH – REŽIM OD 3. 12. 2026 (má prednosť pred staršími rozpismi)
+
+Samuel 3. 12.: Claude má na starosti celý svah (followeri, roly, reels) **aj Roblox hru „Ski Resort Followers“** (3 strediská, lanovky, skoky, preteky, Pro lyže; kód **SVAH1 = +10 % rýchlosť / 7 dní**; link je v bio @svah.followerov). Hra je v Samuelovom Roblox Studiu na Macu (anglicky). Launch reel: Dge26xItd1a (3. 12.).
+
+**Týždenný rytmus (1 reel denne, aby sa formáty nekanibalizovali):**
+- **Každý večer ~22:00 – nočný beh svahu** (komenty → roly/farby/hokej, DM, log) – ako doteraz.
+- **Po, St, Pi, So, Ne – reel zo svahu** (striedať formáty: splnené priania / hokej / šialené priania / pre nových ľudí ako „Toto NIE JE NPC“).
+- **Ut – Roblox reel „Čo pridáme tento týždeň?“** (gameplay + výzva: najlajkovanejší komentár = týždenný update).
+- **Št – Roblox update:** postaviť víťazný nápad v Roblox Studiu (computer use na Macu, Studio otvorené) + otestovať + Publish.
+- **Pi/So – Roblox reel „Update je vonku“** (záznam gameplayu z Roblox appky, titulky, hlas Brian) – v ten deň svahový reel vynechať.
+- **Ne – týždenný report Samuelovi:** IG followeri, výkon reelov, Roblox návštevy / hráči / Robux, koľko ľudí použilo SVAH1.
+
+Podmienky: Mac zobudený, Chrome s rozšírením Claude, pre Roblox otvorené Roblox Studio. ElevenLabs má málo kreditov (≈2 000 = ~6 videí) – pri tomto tempe treba vyšší plán.
+
 ## ⭐ AKTUÁLNY REŽIM (od 4. 11. 2026, 16:45) – má prednosť pred starším rozpisom nižšie
 
 Samuel: „Zapneš sa dvakrát za deň a urobíš všetko, čo treba. Každý deň 100 % aktualizované, videá správne, nech ľudia stále majú záujem.“
