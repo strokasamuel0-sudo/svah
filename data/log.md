@@ -527,3 +527,14 @@
 - 🎬 REEL `SkiResortFollowers_Launch_SK` (Samuelovo video, 28 s) ZVEREJNENÝ: **Dge26xItd1a**. Popis SK: Svah followerov je na Robloxe, 3 strediská, lanovky, skoky, preteky, kód SVAH1 (+10 % / 7 dní), link v bio, najlajkovanejší nápad = týždenný update. Overené cez API ✅. Bio už má link „Roblox hra ski resort followers“ + highlight Roblox.
 - Nový režim (svah + Roblox) zapísaný v AUTOPILOT.md.
 - Výkon: NPC Dgc03hWNkca 2 487 / 51 / 20 (19 h), šialené priania Dgdix75tZ3H 1 522 / 51 / 11 (13 h). IG 9 224.
+
+## 3.12. ~22:35 – 23:30 – Samuel: nočný beh + Roblox reel „spustili sme hru, čoskoro aj pre mladších ako 16“
+- IG **9 214** (−10 od obeda). Výkon: Roblox launch Dge26xItd1a 1 301 / 32 / 8 (12 h), šialené priania Dgdix75tZ3H 1 769 / 57 / 22, NPC Dgc03hWNkca 2 886 / 62 / 22, hokej DgX_wOBtCKU 4 411 / 150 / 77.
+- SYNC (komenty od 2.12. 21:30Z – 38, sken cez /robots.txt kartu – profil/reels stránka v Chrome zamŕzala): +14 lyžiarov (tomas3_f sánky s motorom, lili.cz.vom, minimotor_misa čierna, helajs_private_ Rossignol, kokotnacele222, verca_fab7, madarsky_drevak47, teodor.noga, schleiss_v záchranár červená, sct_slavik snowboard, filipek_is_the_best šéf dronov žltá, ruszo.f snowboard modrá, vaclavbelohuby sánky). Hokej modrí +2 (madysebastian, lukaa_s44). Roly: ratrak lukaslesko999 (úprava ľadu), coach zemanova_zoe (snowboard), rescue schleiss_v, filipek_is_the_best. lili2413749 fialová helma. Lyžiari 3 424 · čakáreň 5 743.
+- Nápady: terka_stastkova herňa (deň 2), ninafoffova delfín ako boby, verca_fab7 sánkovanie psov, fandaaaa_p Red Bull v ruke, alex730351 krampus, madarsky_drevak47 kolobežka s lyžou, matylda kôň (pýta sa kedy). Nefolloweri: vodicka.mattoni_2.0, kubikbrumik4 hospůdka, t0mashko._.824 záchranár, simon.engel11 traktor.
+- ⚠️ Roblox 16+: honzaaczxd „prečo 16+, nechcem dávať občianku“, brankokere „neviem sa joinut“, DM Aneta Schwarzova „proč je tam věk“ → dopyt mladších je reálny.
+- DM: Aneta – odpísané (zatiaľ 16+, pracujeme na mladších). Matylda (žiadosť prijatá) – kôň v práci, dátum zatiaľ nie. Ostatné žiadosti (Tobiáš AI, fajne_zabak, koenigsengg, Přemek) – neprijaté.
+- 🎬 REEL ZVEREJNENÝ **DggLSjxtIcn** (21 s, SK titulky, hudba z promo_v1, BEZ hlasu – ElevenLabs má 10 kreditov): reálny gameplay z Roblox appky (OBS „Zachytávanie monitora“, transform Obal 1080×1920 – „Zachytávanie okna“ dáva zamrznutý obraz!) → „Dnes sme spustili našu Roblox hru“ → lanovka → lyžovanie/preteky → skoky a triky → 3 strediská → karta hry „Ages 16+“ „zatiaľ od 16, čoskoro aj pre mladších“ → „Daj follow“. POPIS overený cez API ✅ (pozn.: pri zdieľaní sa popis neuložil – opravené cez Upraviť + execCommand insertText).
+- Nová funkcia na svah tento beh NEPOSTAVENÁ (čas išiel na nahrávanie Robloxu).
+- ElevenLabs: **10 kreditov** → bez upgradu žiadny hlas.
+- POSLEDNÝ_KOMENT_TS: 2026-12-03T21:30:00Z
