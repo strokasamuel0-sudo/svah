@@ -522,3 +522,8 @@
 - 🟡 KUKLY: 0 nových. misa_cz77 chýba meno, e_kov.acova treba adresu.
 - ElevenLabs ~2 050 kreditov.
 - POSLEDNÝ_KOMENT_TS: 2026-12-02T21:30:00Z
+
+## 3.12. ~10:55 – Samuel: launch Roblox hry
+- 🎬 REEL `SkiResortFollowers_Launch_SK` (Samuelovo video, 28 s) ZVEREJNENÝ: **Dge26xItd1a**. Popis SK: Svah followerov je na Robloxe, 3 strediská, lanovky, skoky, preteky, kód SVAH1 (+10 % / 7 dní), link v bio, najlajkovanejší nápad = týždenný update. Overené cez API ✅. Bio už má link „Roblox hra ski resort followers“ + highlight Roblox.
+- Nový režim (svah + Roblox) zapísaný v AUTOPILOT.md.
+- Výkon: NPC Dgc03hWNkca 2 487 / 51 / 20 (19 h), šialené priania Dgdix75tZ3H 1 522 / 51 / 11 (13 h). IG 9 224.
