@@ -1,0 +1,106 @@
+{
+ "align": "cust",
+ "focus": "schleiss_v",
+ "voice": "voice_roly0412",
+ "out": "reel_roly0412",
+ "boardN": 9214,
+ "goal": [
+  9500,
+  "Do klziska ⛸️"
+ ],
+ "sents": [
+  "Splnené priania, kolo päť! Napísali ste, čím chcete byť, a my sme to splnili.",
+  "Horská služba má nového záchranára. Kontroluje lavíny v červenomodrej bunde.",
+  "Filip je od dnes šéf dronov, ktoré mapujú lavíny.",
+  "Matej chcel vystupovať na stage. Teraz hrá ako DJ.",
+  "A Zoe je nová trénerka snowboardu.",
+  "Chýbaš tu? Napíš do komentára, čím chceš byť."
+ ],
+ "segs": [
+  {
+   "shot": "crowdWide",
+   "cap": [
+    "*SPLNENÉ* priania ✅",
+    "kolo 5"
+   ],
+   "y": 1400
+  },
+  {
+   "shot": "tagCam",
+   "tag": "schleiss_v",
+   "dist": 12,
+   "cap": [
+    "@schleiss_v",
+    "⛑️ *HORSKÁ SLUŽBA*"
+   ],
+   "y": 1400,
+   "comment": [
+    "schleiss_v",
+    "Horský záchranář ( konroly lavin ) červenomodrá bunda"
+   ],
+   "cy": 420
+  },
+  {
+   "shot": "tagCam",
+   "tag": "filipek_is_the_best",
+   "dist": 12,
+   "cap": [
+    "@filipek_is_the_best",
+    "🚁 šéf *DRONOV*"
+   ],
+   "y": 1400,
+   "comment": [
+    "filipek_is_the_best",
+    "Mohe přaní je být šéf dronů které mapují laviny a posílají první pomoc"
+   ],
+   "cy": 420
+  },
+  {
+   "shot": "tagCam",
+   "tag": "mateeeejjjjjj",
+   "dist": 12,
+   "cap": [
+    "@mateeeejjjjjj",
+    "🎧 *DJ* na stage"
+   ],
+   "y": 1400,
+   "comment": [
+    "mateeeejjjjjj",
+    "Prosiiim vystupovať na stagy a bunda modra👀"
+   ],
+   "cy": 420
+  },
+  {
+   "shot": "tagCam",
+   "tag": "zemanova_zoe",
+   "dist": 12,
+   "cap": [
+    "@zemanova_zoe",
+    "🏂 *TRÉNERKA* snowboardu"
+   ],
+   "y": 1400,
+   "comment": [
+    "zemanova_zoe",
+    "Mozem byt trenerka snowboardu"
+   ],
+   "cy": 420
+  },
+  {
+   "shot": "lodge",
+   "cap": [
+    "Chýbaš tu? 👀",
+    "napíš *čím chceš byť* 👇"
+   ],
+   "y": 1400
+  }
+ ],
+ "end": [
+  [
+   "Napíš *čím chceš byť* 👇",
+   "+ farbu bundy"
+  ],
+  [
+   "svahfollowerov.online · odkaz v bio"
+  ]
+ ]
+}

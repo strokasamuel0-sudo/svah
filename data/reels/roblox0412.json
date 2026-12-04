@@ -1,0 +1,78 @@
+{
+ "align": "fs",
+ "focus": "schleiss_v",
+ "voice": "voice_roblox0412",
+ "out": "reel_roblox0412",
+ "boardN": 9214,
+ "goal": [
+  9500,
+  "Do klziska ⛸️"
+ ],
+ "sents": [
+  "Svah followerov má vlastnú hru na Robloxe!",
+  "Lyžuješ sám za seba, jazdíš lanovkami a skáčeš na mostíku.",
+  "Pretekáš s kamarátmi a zbieraš rekordy.",
+  "Zatiaľ je hra od šestnástich rokov, ale pracujeme na tom, aby ju čoskoro mohli hrať aj mladší.",
+  "S kódom SVAH1 máš celý týždeň o desať percent vyššiu rýchlosť.",
+  "Odkaz na hru nájdeš v bio. A napíš, čo máme do hry pridať ako prvé."
+ ],
+ "segs": [
+  {
+   "shot": "aerial",
+   "cap": [
+    "🎮 *SVAH* na Robloxe!",
+    "Ski Resort Followers"
+   ],
+   "y": 1400
+  },
+  {
+   "shot": "liftRide",
+   "cap": [
+    "lanovky, zjazdovky",
+    "a *skokanský mostík*"
+   ],
+   "y": 1400
+  },
+  {
+   "shot": "fs",
+   "cap": [
+    "🏁 *PRETEKY*",
+    "s kamošmi"
+   ],
+   "y": 1400
+  },
+  {
+   "shot": "crowdWide",
+   "cap": [
+    "zatiaľ *16+* ⏳",
+    "čoskoro aj pre *mladších*"
+   ],
+   "y": 1400
+  },
+  {
+   "shot": "crane",
+   "cap": [
+    "kód *SVAH1* 🎁",
+    "+10 % rýchlosť na 7 dní"
+   ],
+   "y": 1400
+  },
+  {
+   "shot": "lodge",
+   "cap": [
+    "hra = *link v bio* 👆",
+    "čo pridáme ako prvé? 👇"
+   ],
+   "y": 1400
+  }
+ ],
+ "end": [
+  [
+   "*Ski Resort Followers* 🎮",
+   "na Robloxe"
+  ],
+  [
+   "odkaz v bio · daj follow"
+  ]
+ ]
+}
