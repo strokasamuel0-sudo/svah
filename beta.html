@@ -558,7 +558,7 @@ const ROLE_TXT = {
 };
 const RATRAK_CHIEF='_r.majerech_'; /* vedúci ratrakárov – prianie z 25.–26. 11. (Deň 1, Deň 2…) */
 function groomDriver(st){ const c=ROLES.ratrak.filter(u=>roleOf.get(u)==='ratrak'); if(!c.length) return ''; if(c.includes(RATRAK_CHIEF)&&st.session%2===0) return RATRAK_CHIEF; const o=c.filter(u=>u!==RATRAK_CHIEF); return o.length?o[Math.floor(st.session/2)%o.length]:c[0]; }
-const ROLE_CHIEF={'adr1._.nn':'👑 HLAVNÝ TRÉNER FREESTYLE','michal_srutek':'👑 ŠÉF POLÍCIE NA SVAHU','jo_yuri_fanpage222':'👑 HLAVNÁ TRÉNERKA SNOWBOARDU'}; /* prianie z DM 27. 11. */
+const ROLE_CHIEF={'adr1._.nn':'👑 HLAVNÝ TRÉNER FREESTYLE','michal_srutek':'👑 ŠÉF POLÍCIE NA SVAHU','jo_yuri_fanpage222':'👑 HLAVNÁ TRÉNERKA SNOWBOARDU','vanesskatomsickova':'👑 HLAVNÁ TRÉNERKA LYŽOVANIA','eliska.dzurikova':'👑 VEDÚCA VLEKU','stan.peduzzi':'👑 VELITEĽ ZASNEŽOVANIA','_kubaku_official':'👑 HLAVNÝ DJ'}; /* prianie z DM 27. 11. */
 function roleLive(p){ const t0=roleLive0(p), c=ROLE_CHIEF[p.u]; return c?c+' · '+t0:t0; }
 function roleLive0(p){
   const t = (Date.now()/1000)%86400;
