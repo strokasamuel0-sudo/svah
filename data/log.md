@@ -538,3 +538,14 @@
 - Nová funkcia na svah tento beh NEPOSTAVENÁ (čas išiel na nahrávanie Robloxu).
 - ElevenLabs: **10 kreditov** → bez upgradu žiadny hlas.
 - POSLEDNÝ_KOMENT_TS: 2026-12-03T21:30:00Z
+
+## 4.12. ~08:15 – 08:50 – Samuel: nočný beh + 2 reely (svah + Roblox na zábere svahu)
+- IG **9 238** (+24 cez noc). Roblox reel DggLSjxtIcn (3.12. noc, bez hlasu) **už neexistuje** (zmazaný) → nahradený novým reelom s hlasom.
+- SYNC (od 3.12. 21:30Z, 5 komentov): mateeeejjjjjj DJ + modrá bunda (rola dj), rusnak9929 zelená, hokej modrí +yaroxzx, terka_stastkova herňa (deň 2). Lyžiari 3 426 · čakáreň 5 743.
+- DM: nič nové na odpoveď (Aneta „Dobre“, Matylda like). Žiadosti (Tobiáš AI, fajne_zabak, koenigsengg, Přemek) neprijaté.
+- ElevenLabs v Chrome je **nový účet (30 045 kreditov)** – hlas Brian + Multilingual v2 nastavené ručne. Stiahnutie: hook `URL.createObjectURL` + tlačidlo „Download Audio“ (audio.src je MediaSource blob, fetch nejde).
+- 🎬 REEL 1 **DghLI-HtsMR** (roly0412, 29,4 s, Brian): Splnené priania kolo 5 – schleiss_v horská služba, filipek_is_the_best šéf dronov, mateeeejjjjjj DJ (záber `apres` – tagCam na DJ ukazuje prázdnu oblohu), zemanova_zoe trénerka snowboardu. Pozn.: `align:"cust"` + `focus` na človeka s rolou (rescue) = chyba „reading 'x'“ → focus musí byť bežný lyžiar.
+- 🎬 REEL 2 **DghKqXvN3X4** (roblox0412, 32,8 s, Brian): záber zo svahu + texty o Roblox hre – lanovky/mostík, preteky, „zatiaľ 16+, čoskoro aj pre mladších“, kód SVAH1, link v bio.
+- ⚠️ IG web pri zdieľaní **zahodí popis** (oba reely mali caption null) → vždy po zdieľaní over cez API a doplň cez ⋯ → Upraviť: `execCommand('insertText')` po riadkoch + keydown Enter so shiftKey, potom „Hotovo“. Overené ✅ pri oboch.
+- Nová funkcia na svah tento beh nepostavená.
+- POSLEDNÝ_KOMENT_TS: 2026-12-04T07:15:00Z
