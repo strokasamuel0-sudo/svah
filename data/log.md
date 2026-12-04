@@ -549,3 +549,14 @@
 - ⚠️ IG web pri zdieľaní **zahodí popis** (oba reely mali caption null) → vždy po zdieľaní over cez API a doplň cez ⋯ → Upraviť: `execCommand('insertText')` po riadkoch + keydown Enter so shiftKey, potom „Hotovo“. Overené ✅ pri oboch.
 - Nová funkcia na svah tento beh nepostavená.
 - POSLEDNÝ_KOMENT_TS: 2026-12-04T07:15:00Z
+
+## 4.12. ~22:50 – 23:30 – Samuel: nočný beh
+- IG **9 283** (+45 od rána). Výkon (≈14 h): svah reel DghLI-HtsMR 1 720 / 58 / 20 · Roblox reel DghKqXvN3X4 1 782 / 42 / 3 (Roblox má zobrazenia, ale skoro žiadne komenty).
+- SYNC (od 4.12. 07:15Z, 26 komentov): ratrak ficmatej, sebo.kovac33 · lift mirko_tomasik (stavať lanovky), jantolak_simon_ vlekár čierna/červené nohavice · kids j_fenclova09 (Jitka, biela) · dj gachova.terezka (spevačka) · hokej asistent modrých twobraders1013. Lyžiari 3 432 · čakáreň 5 742.
+- Opakované prosby ľudí, čo UŽ rolu majú (vanesskatomsickova „deň 25“, eliska.dzurikova deň 4, stan.peduzzi deň 3, _kubaku_official deň 3) → **FUNKCIA: 👑 šéfovia rolí** v ROLE_CHIEF (index+beta): HLAVNÁ TRÉNERKA LYŽOVANIA, VEDÚCA VLEKU, VELITEĽ ZASNEŽOVANIA, HLAVNÝ DJ.
+- ⚠️ Roblox 16+: matylda.poloczkova „Du si zahrat… nebo vlastně nemůžu 😢“ – ďalší mladší, čo hrať nemôže.
+- Nefolloweri (bez akcie): fitlibum, learamp33 hokej, dorianlenghart, bobor.cop, filipko.c.14, julinekdaniel, bore.k123456 (nevhodné).
+- DM: nič nové. Žiadosti bez zmeny.
+- 🎬 REEL **Dgiud4YNpBI** (uztam0412, 29,5 s, Brian, `&den`): „Deň 25 čo píšem… ale ty už TAM SI!“ – Vanessa, Eliška, Stan (tagCam), Kubaku (apres), „nevidíš sa? hľadaj na webe“. Zdieľané bez popisu → popis doplnený cez Upraviť, overený API ✅.
+- ElevenLabs: po vložení textu cez setter treba reálne kliknúť do textarea a napísať medzeru, inak „Generate“ vráti starú nahrávku. Stiahnuť cez download ikonu pri „Generation 1“ (tlačidlo Download Audio dole môže dať staršiu). 29 005 kreditov.
+- POSLEDNÝ_KOMENT_TS: 2026-12-04T22:00:00Z
