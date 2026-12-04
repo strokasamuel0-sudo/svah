@@ -1,0 +1,103 @@
+{
+ "align": "cust",
+ "focus": "fandaaaaaaaaaaaaaa_p",
+ "voice": "voice_uztam0412",
+ "out": "reel_uztam0412",
+ "boardN": 9238,
+ "goal": [
+  9500,
+  "Do klziska ⛸️"
+ ],
+ "sents": [
+  "Niektorí z vás píšu každý deň to isté. Deň tri, deň štyri, deň dvadsaťpäť.",
+  "Vanessa, ty už dávno si trénerka. A od dnes hlavná trénerka lyžovania.",
+  "Eliška vlek už vedie. Od dnes ako vedúca vleku s korunkou.",
+  "Stan je veliteľ zasnežovania.",
+  "A Kubaku je od dnes hlavný DJ.",
+  "Nevidíš sa? Napíš svoje meno do hľadania na našom webe. Odkaz je v bio."
+ ],
+ "segs": [
+  {
+   "shot": "crowdWide",
+   "cap": [
+    "Deň *25* čo píšem… 😅",
+    "ale ty už *TAM SI*!"
+   ],
+   "y": 1400
+  },
+  {
+   "shot": "tagCam",
+   "tag": "vanesskatomsickova",
+   "dist": 12,
+   "cap": [
+    "@vanesskatomsickova",
+    "👑 *HLAVNÁ TRÉNERKA*"
+   ],
+   "y": 1400,
+   "comment": [
+    "vanesskatomsickova",
+    "Den 25 co píšu můžu být nejlepší trenérkou lyžováni a chci mít modrou bundu"
+   ],
+   "cy": 420
+  },
+  {
+   "shot": "tagCam",
+   "tag": "eliska.dzurikova",
+   "dist": 12,
+   "cap": [
+    "@eliska.dzurikova",
+    "👑 *VEDÚCA VLEKU*"
+   ],
+   "y": 1400,
+   "comment": [
+    "eliska.dzurikova",
+    "Den 4 co chcem byť vedúcou vleku"
+   ],
+   "cy": 420
+  },
+  {
+   "shot": "tagCam",
+   "tag": "stan.peduzzi",
+   "dist": 12,
+   "cap": [
+    "@stan.peduzzi",
+    "👑 *VELITEĽ* zasnežovania"
+   ],
+   "y": 1400,
+   "comment": [
+    "stan.peduzzi",
+    "den 3 co píšu že chci být velitel zasněžování"
+   ],
+   "cy": 420
+  },
+  {
+   "shot": "apres",
+   "cap": [
+    "@_kubaku_official",
+    "👑 hlavný *DJ* 🎧"
+   ],
+   "y": 1400,
+   "comment": [
+    "_kubaku_official",
+    "Deň 3. Môžem byť DJ 🎧. (KUBAKU)"
+   ],
+   "cy": 420
+  },
+  {
+   "shot": "lodge",
+   "cap": [
+    "Nevidíš sa? 🔍",
+    "napíš meno do *hľadania* na webe"
+   ],
+   "y": 1400
+  }
+ ],
+ "end": [
+  [
+   "Nájdi sa na *svahfollowerov.online* 🔍"
+  ],
+  [
+   "odkaz v bio · daj follow"
+  ]
+ ]
+}
