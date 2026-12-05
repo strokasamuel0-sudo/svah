@@ -1,0 +1,76 @@
+{
+ "align": "cust",
+ "focus": "fandaaaaaaaaaaaaaa_p",
+ "voice": "voice_novi0512",
+ "out": "reel_novi0512",
+ "boardN": 9283,
+ "goal": [
+  9500,
+  "Do klziska ⛸️"
+ ],
+ "sents": [
+  "Každý jeden z týchto lyžiarov je skutočný človek, ktorý nás sleduje.",
+  "Chceš tu byť aj ty? Daj follow a do komentára napíš, čím chceš byť.",
+  "Záchranár vo vrtuľníku?",
+  "Ratrakista, ktorý upravuje svah?",
+  "Alebo hokejista v našom tíme?",
+  "Do pár dní tu budeš so svojím menom. Úplne zadarmo."
+ ],
+ "segs": [
+  {
+   "shot": "crowdWide",
+   "cap": [
+    "každý lyžiar = *SKUTOČNÝ* follower",
+    "9 283 ľudí 😳"
+   ],
+   "y": 1400
+  },
+  {
+   "shot": "aerial",
+   "cap": [
+    "1️⃣ daj *FOLLOW*",
+    "2️⃣ napíš *čím chceš byť* 👇"
+   ],
+   "y": 1400
+  },
+  {
+   "shot": "tagCam",
+   "tag": "schleiss_v",
+   "dist": 12,
+   "cap": [
+    "⛑️ *ZÁCHRANÁR*?"
+   ],
+   "y": 1400
+  },
+  {
+   "shot": "ratrak",
+   "cap": [
+    "🚜 *RATRAKISTA*?"
+   ],
+   "y": 1400
+  },
+  {
+   "shot": "rink",
+   "cap": [
+    "🏒 *HOKEJISTA*?"
+   ],
+   "y": 1400
+  },
+  {
+   "shot": "lodge",
+   "cap": [
+    "do pár dní *TU SI* ✅",
+    "so svojím menom · zadarmo"
+   ],
+   "y": 1400
+  }
+ ],
+ "end": [
+  [
+   "Napíš *čím chceš byť* 👇"
+  ],
+  [
+   "daj follow · svahfollowerov.online"
+  ]
+ ]
+}
