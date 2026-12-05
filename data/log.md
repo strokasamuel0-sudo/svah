@@ -560,3 +560,9 @@
 - 🎬 REEL **Dgiud4YNpBI** (uztam0412, 29,5 s, Brian, `&den`): „Deň 25 čo píšem… ale ty už TAM SI!“ – Vanessa, Eliška, Stan (tagCam), Kubaku (apres), „nevidíš sa? hľadaj na webe“. Zdieľané bez popisu → popis doplnený cez Upraviť, overený API ✅.
 - ElevenLabs: po vložení textu cez setter treba reálne kliknúť do textarea a napísať medzeru, inak „Generate“ vráti starú nahrávku. Stiahnuť cez download ikonu pri „Generation 1“ (tlačidlo Download Audio dole môže dať staršiu). 29 005 kreditov.
 - POSLEDNÝ_KOMENT_TS: 2026-12-04T22:00:00Z
+
+## 5.12. ~08:30 – 09:00 – Samuel: „ďalšie video, aby prilákalo nových ľudí – nech to nie je stále to isté“
+- IG **9 295**. Prvý návrh (novi0512 – zase formát „čím chceš byť“) Samuel zastavil: „skoro každé video je to isté“ → nový formát.
+- 🎬 REEL **Dgjw8z9NreS** (noc0512, 27,9 s, Brian, **`&noc` – nočný vzhľad prvýkrát**): „Čo sa deje na svahu, keď spíš?“ – nočný svah zo vzduchu (každý lyžiar = skutočný človek) → osvetlená chata → ratraky + snežné delá → „AI číta vaše komentáre“ → „ráno si tu so svojím menom“ → „dnes v noci si na rade ty“. Cieľ: noví ľudia (vysvetľuje koncept). Popis doplnený cez Upraviť, overený ✅.
+- Pozn.: shot `fire` v noci = tmavá budova zblízka (zlé), `crowdWide` v noci ukázal stromy → nahradené `cust` a `liftRide`.
+- Nápad do budúcna (iné formáty): nočné/denné kontrasty, „nájdi sa za 10 s“, rast svahu v čase, AI zákulisie.
