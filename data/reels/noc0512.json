@@ -1,0 +1,72 @@
+{
+ "align": "cust",
+ "focus": "fandaaaaaaaaaaaaaa_p",
+ "voice": "voice_noc0512",
+ "out": "reel_noc0512",
+ "boardN": 9283,
+ "goal": [
+  9500,
+  "Do klziska ⛸️"
+ ],
+ "sents": [
+  "Toto je svah, na ktorom je každý lyžiar skutočný človek.",
+  "Ale najviac sa tu deje v noci, keď všetci spia.",
+  "Ratraky upravujú zjazdovky a snežné delá zasnežujú.",
+  "A umelá inteligencia číta všetky vaše komentáre.",
+  "Kto napíše, čím chce byť, ráno sa zobudí na svahu so svojím menom.",
+  "Napíš do komentára, čím chceš byť. Dnes v noci prídeš na rad ty."
+ ],
+ "segs": [
+  {
+   "shot": "aerial",
+   "cap": [
+    "každý lyžiar = *skutočný človek*"
+   ],
+   "y": 1400
+  },
+  {
+   "shot": "lodge",
+   "cap": [
+    "čo sa tu deje *V NOCI*? 👀"
+   ],
+   "y": 1400
+  },
+  {
+   "shot": "ratrak",
+   "cap": [
+    "🚜 ratraky · ❄️ snežné delá"
+   ],
+   "y": 1400
+  },
+  {
+   "shot": "snowGuns",
+   "cap": [
+    "🤖 AI číta *vaše komentáre*"
+   ],
+   "y": 1400
+  },
+  {
+   "shot": "fire",
+   "cap": [
+    "ráno si tu *so svojím menom* ☀️"
+   ],
+   "y": 1400
+  },
+  {
+   "shot": "crowdWide",
+   "cap": [
+    "napíš *čím chceš byť* 👇",
+    "dnes v noci si na rade *TY*"
+   ],
+   "y": 1400
+  }
+ ],
+ "end": [
+  [
+   "Dnes v noci *si na rade ty* 🌙"
+  ],
+  [
+   "daj follow · napíš čím chceš byť"
+  ]
+ ]
+}
