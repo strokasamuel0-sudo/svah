@@ -582,3 +582,12 @@
 - Roblox: návštevy/Robux/SVAH1 tento týždeň nemerané (bez prístupu k Roblox Creator Dashboard v tomto behu). Hlavný problém: hra 16+ – opakované sťažnosti (Matylda, honzaaczxd, brankokere, Aneta).
 - ElevenLabs: nový účet ~28 tis. kreditov.
 - POSLEDNÝ_KOMENT_TS: 2026-12-06T08:30:00Z
+
+## 6.12. ~23:10 – 23:55 – Samuel: nočný beh
+- IG **9 413** (+43 od rána). Týždenný reel DgmeRd7tT8B 2 087/62/6 (14 h), nočný Dgjw8 2 788/76/37.
+- SYNC (od 6.12. 08:30Z, 11 komentov): odpovede na „čo postavíme ďalej?“ – lyžiarska škola (vanesskatomsickova chce byť šéfka, matej__________s šéf), krasokorčuliarsky štadión (matylda), heliport (eliska_obermannova – už existuje), skoky (roderikbabicz). Farby: petrilakjozef88 svetlomodrá, adellaondrejkova burgundy mikina + čierne nohavice, hannah_stay_8 biela/snowboard (deň 2), _abaffyovq_ fialová. Nefollower mart.inek480 ratrak.
+- **FUNKCIA: 🎿 LYŽIARSKA ŠKOLA** – tabuľa detského svahu premenovaná („LYŽIARSKA ŠKOLA · riaditeľka @vanesskatomsickova“), ROLE_CHIEF: vanesskatomsickova 👑 RIADITEĽKA LYŽIARSKEJ ŠKOLY, matej__________s ⭐ ZÁSTUPCA (rola coach). Index + beta.
+- DM: Adrián (adr1._.nn) – rekord 91,3 m na mostíku na webe + chce nábor do tímu trénerov freestylu → spomenutý v popise, nábor sľúbený do budúceho videa. Elinka (placha.eliska, follower) – žiadosť prijatá, pridaná ako lyžiarka, pýtam farbu.
+- 🎬 REEL **Dgn6ggrtX3i** (skola0612, 28 s, Brian, `&den`) – formát „vy ste navrhli → postavili sme + HLASOVANIE“: lyžiarska škola → riaditeľka Vanessa → zástupca Matej → heliport už máme → hlasovanie 1 krasokorčuľovanie / 2 veľké skoky. Popis overený ✅.
+- ⏭️ ĎALEJ: spočítať hlasy 1/2 pod Dgn6ggrtX3i a postaviť víťaza; reel „nábor trénerov freestylu“ pre adr1._.nn.
+- POSLEDNÝ_KOMENT_TS: 2026-12-06T22:00:00Z
