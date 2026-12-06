@@ -566,3 +566,19 @@
 - 🎬 REEL **Dgjw8z9NreS** (noc0512, 27,9 s, Brian, **`&noc` – nočný vzhľad prvýkrát**): „Čo sa deje na svahu, keď spíš?“ – nočný svah zo vzduchu (každý lyžiar = skutočný človek) → osvetlená chata → ratraky + snežné delá → „AI číta vaše komentáre“ → „ráno si tu so svojím menom“ → „dnes v noci si na rade ty“. Cieľ: noví ľudia (vysvetľuje koncept). Popis doplnený cez Upraviť, overený ✅.
 - Pozn.: shot `fire` v noci = tmavá budova zblízka (zlé), `crowdWide` v noci ukázal stromy → nahradené `cust` a `liftRide`.
 - Nápad do budúcna (iné formáty): nočné/denné kontrasty, „nájdi sa za 10 s“, rast svahu v čase, AI zákulisie.
+
+## 6.12. ~09:45 – 10:30 – Samuel: nočný beh (nedeľa) + týždenný report
+- Chrome bol najprv odpojený → Samuel znova pripojil.
+- IG **9 370** (+75 od 5.12. ráno; týždeň 30.11. → 6.12.: 9 094 → 9 370 = **+276**).
+- SYNC (od 4.12. 22:00Z, 59 komentov, 46 od followerov): +16 lyžiarov; ratrak nico.hausner3 (snowboard č. 3), seiwaldantonin, marek_w070 · rescue sasabiker, krystof323 · coach zariii.dicer, eli_mega_secret · kids pronaj_barcinka (Barča) · lift d.vajcner · hotel ninafoffova (čapuje v après bare – písala 3×), adellaondrejkova (čašníčka, deň 10) · hokej modrí martinas1909, tumic_26, červení horselover.kat_ · farby tete_puk fialová (deň 3), chochlikjakub červená (5×). Lyžiari 3 448 · čakáreň 5 737.
+- Nápady: lukaslesko999 stánok s punčom a klobásou, vitrandysek1 „Red Bull helma“ (dostal červenú helmu – značku nedávame).
+- DM: Matylda (bobová dráha „mega dobrá“) – odpísané; Matyáš (žiadosť „můžu dotaz?“) – prijaté, odpísané. Ostatné žiadosti (prílohy od cudzích) neprijaté.
+- 🎬 REEL **DgmeRd7tT8B** (tyzden0612, 26,2 s, Brian, `&den`) – nový formát „1 týždeň na svahu“: hokej → nové roly → prví šéfovia → Roblox hra → „+276 nových ľudí, čo postavíme ďalej?“. Popis overený ✅.
+
+### 📊 TÝŽDENNÝ REPORT (30.11. – 6.12.)
+- Followeri: 9 094 → 9 370 (**+276**, ~39/deň).
+- Reely (zhliadnutia / ♥ / komenty, stav 6.12. ráno): hokej DgX_wOBtCKU 4 411+/150/77 (4.12.) · hokejové tímy DgYoZ 3 199/73/66 · NPC Dgc03 2 946/63/24 · roly3 DgYAE 2 535/80/54 · roly4 DgbCG 2 024/60/39 · šialené priania Dgdix 1 892/62/23 · Roblox launch Dge26 1 682/38/8 · Roblox na svahu DghKq 1 880/44/3 · splnené 5 DghLI 1 978/62/24 · už tam si Dgiud 1 938/61/8 · **nočný svah Dgjw8 2 671/76/37** (najlepší z posledných 6).
+- Čo funguje: hokej/tímy a „čím chceš byť“ (komenty), nočný formát (nový vzhľad + príbeh) prekonal posledné reely. Roblox reely = zhliadnutia, ale takmer nulové komenty (16+ blokuje mladé publikum).
+- Roblox: návštevy/Robux/SVAH1 tento týždeň nemerané (bez prístupu k Roblox Creator Dashboard v tomto behu). Hlavný problém: hra 16+ – opakované sťažnosti (Matylda, honzaaczxd, brankokere, Aneta).
+- ElevenLabs: nový účet ~28 tis. kreditov.
+- POSLEDNÝ_KOMENT_TS: 2026-12-06T08:30:00Z
