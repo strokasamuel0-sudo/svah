@@ -1,0 +1,95 @@
+{
+ "align": "cust",
+ "focus": "fandaaaaaaaaaaaaaa_p",
+ "voice": "voice_skola0612",
+ "out": "reel_skola0612",
+ "boardN": 9370,
+ "goal": [
+  9500,
+  "Do klziska ⛸️"
+ ],
+ "sents": [
+  "Pýtali sme sa vás, čo postavíme ďalej. Najviac z vás chcelo lyžiarsku školu.",
+  "Riaditeľkou je Vanessa.",
+  "A Matej je jej zástupca.",
+  "Pristávaciu plochu pre vrtuľník už máme.",
+  "A teraz hlasovanie. Jednotka, krasokorčuliarsky štadión. Dvojka, veľké skoky.",
+  "Napíš do komentára jedna alebo dva. Postavíme to, čo bude mať viac hlasov."
+ ],
+ "segs": [
+  {
+   "shot": "kids",
+   "cap": [
+    "vy ste navrhli 👇",
+    "*LYŽIARSKA ŠKOLA* ✅"
+   ],
+   "y": 1400
+  },
+  {
+   "shot": "tagCam",
+   "tag": "vanesskatomsickova",
+   "dist": 12,
+   "cap": [
+    "👑 *RIADITEĽKA*",
+    "@vanesskatomsickova"
+   ],
+   "y": 1400,
+   "comment": [
+    "vanesskatomsickova",
+    "můžu být šéf té lyžařské školy?"
+   ],
+   "cy": 420
+  },
+  {
+   "shot": "tagCam",
+   "tag": "matej__________s",
+   "dist": 12,
+   "cap": [
+    "⭐ *ZÁSTUPCA*",
+    "@matej__________s"
+   ],
+   "y": 1400,
+   "comment": [
+    "matej__________s",
+    "Lyžiarka škola a ja ako jej šéf 🫡"
+   ],
+   "cy": 420
+  },
+  {
+   "shot": "heliHotel",
+   "cap": [
+    "🚁 heliport? *UŽ MÁME* ✅"
+   ],
+   "y": 1400,
+   "comment": [
+    "eliska_obermannova",
+    "Postavte přistávací plochu na vrtulník"
+   ],
+   "cy": 420
+  },
+  {
+   "shot": "rink",
+   "cap": [
+    "1️⃣ *KRASOKORČUĽOVANIE* ⛸️",
+    "2️⃣ *VEĽKÉ SKOKY* 🚀"
+   ],
+   "y": 1400
+  },
+  {
+   "shot": "aerial",
+   "cap": [
+    "napíš *1* alebo *2* 👇",
+    "vyhrá viac hlasov"
+   ],
+   "y": 1400
+  }
+ ],
+ "end": [
+  [
+   "Hlasuj: *1* ⛸️ alebo *2* 🚀"
+  ],
+  [
+   "daj follow · svahfollowerov.online"
+  ]
+ ]
+}
