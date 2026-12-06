@@ -558,7 +558,7 @@ const ROLE_TXT = {
 };
 const RATRAK_CHIEF='_r.majerech_'; /* vedúci ratrakárov – prianie z 25.–26. 11. (Deň 1, Deň 2…) */
 function groomDriver(st){ const c=ROLES.ratrak.filter(u=>roleOf.get(u)==='ratrak'); if(!c.length) return ''; if(c.includes(RATRAK_CHIEF)&&st.session%2===0) return RATRAK_CHIEF; const o=c.filter(u=>u!==RATRAK_CHIEF); return o.length?o[Math.floor(st.session/2)%o.length]:c[0]; }
-const ROLE_CHIEF={'adr1._.nn':'👑 HLAVNÝ TRÉNER FREESTYLE','michal_srutek':'👑 ŠÉF POLÍCIE NA SVAHU','jo_yuri_fanpage222':'👑 HLAVNÁ TRÉNERKA SNOWBOARDU','vanesskatomsickova':'👑 HLAVNÁ TRÉNERKA LYŽOVANIA','eliska.dzurikova':'👑 VEDÚCA VLEKU','stan.peduzzi':'👑 VELITEĽ ZASNEŽOVANIA','_kubaku_official':'👑 HLAVNÝ DJ'}; /* prianie z DM 27. 11. */
+const ROLE_CHIEF={'adr1._.nn':'👑 HLAVNÝ TRÉNER FREESTYLE','michal_srutek':'👑 ŠÉF POLÍCIE NA SVAHU','jo_yuri_fanpage222':'👑 HLAVNÁ TRÉNERKA SNOWBOARDU','vanesskatomsickova':'👑 RIADITEĽKA LYŽIARSKEJ ŠKOLY','matej__________s':'⭐ ZÁSTUPCA RIADITEĽKY LYŽ. ŠKOLY','eliska.dzurikova':'👑 VEDÚCA VLEKU','stan.peduzzi':'👑 VELITEĽ ZASNEŽOVANIA','_kubaku_official':'👑 HLAVNÝ DJ'}; /* prianie z DM 27. 11. */
 function roleLive(p){ const t0=roleLive0(p), c=ROLE_CHIEF[p.u]; return c?c+' · '+t0:t0; }
 function roleLive0(p){
   const t = (Date.now()/1000)%86400;
@@ -1128,7 +1128,7 @@ function buildWorld(){
         new THREE.Mesh(new THREE.CylinderGeometry(.55,.5,.1,14).translate(0,.05,0),new THREE.MeshLambertMaterial({color:k%2?'#C8102E':'#1E5AA8'})));
       g.scale.setScalar(SK*.85); scene.add(g); list.push({g,ph:k/kcol.length,lane:-2+((k*7)%5)*3.2}); });
     const kins=[]; ROLES.kids.forEach((u,k)=>{ const p=people.find(q=>q.u===u&&q.kind==='role'); if(!p) return; at(27,-6+k*3,V2); const C=at(0,0); add(p.i,V2,Math.atan2(C.x-V2.x,C.z-V2.z),false,p.c); const F=figs[figs.length-1]; F.mov=1; F.k=figs.length-1; const kid=list[(k*3)%list.length]; kins.push({F,ph:kid.ph-.012,lane:kid.lane+1.6}); });
-    const s=makeSign(['👶 DETSKÝ SVAH','splnené pri 4500 followeroch'],'#E84A8A','#fff',768,200); s.scale.multiplyScalar(.3); at(-36,0,s.position); s.position.y+=14; scene.add(s);
+    const s=makeSign(['🎿 LYŽIARSKA ŠKOLA','👶 detský svah · riaditeľka @vanesskatomsickova'],'#E84A8A','#fff',768,200); s.scale.multiplyScalar(.3); at(-36,0,s.position); s.position.y+=14; scene.add(s);
     WORLD.kids={at,list,kins,v1:new THREE.Vector3(),v2:new THREE.Vector3()}; }
   // 🛷 snežný skúter
   WORLD.skutre=[];
