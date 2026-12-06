@@ -1,0 +1,75 @@
+{
+ "align": "cust",
+ "focus": "fandaaaaaaaaaaaaaa_p",
+ "voice": "voice_tyzden0612",
+ "out": "reel_tyzden0612",
+ "boardN": 9370,
+ "goal": [
+  9500,
+  "Do klziska ⛸️"
+ ],
+ "sents": [
+  "Toto všetko sme na svahu postavili za jeden týždeň.",
+  "Hokejové ihrisko a dva tímy, červení proti modrým.",
+  "Desiatky nových rolí. Záchranári, ratrakisti aj DJ.",
+  "Prví z vás dostali korunku šéfa.",
+  "A spustili sme vlastnú hru na Robloxe.",
+  "Pribudlo vás takmer tristo. Čo postavíme budúci týždeň? Napíš do komentára."
+ ],
+ "segs": [
+  {
+   "shot": "aerial",
+   "cap": [
+    "📅 *1 TÝŽDEŇ* na svahu"
+   ],
+   "y": 1400
+  },
+  {
+   "shot": "rink",
+   "cap": [
+    "🏒 *ČERVENÍ vs MODRÍ*"
+   ],
+   "y": 1400
+  },
+  {
+   "shot": "ratrak",
+   "cap": [
+    "desiatky *nových rolí*",
+    "⛑️ 🚜 🎧"
+   ],
+   "y": 1400
+  },
+  {
+   "shot": "tagCam",
+   "tag": "vanesskatomsickova",
+   "dist": 12,
+   "cap": [
+    "👑 prví *ŠÉFOVIA*"
+   ],
+   "y": 1400
+  },
+  {
+   "shot": "liftRide",
+   "cap": [
+    "🎮 vlastná *Roblox* hra"
+   ],
+   "y": 1400
+  },
+  {
+   "shot": "crowdWide",
+   "cap": [
+    "+276 nových ľudí 🚀",
+    "čo postavíme *ďalej*? 👇"
+   ],
+   "y": 1400
+  }
+ ],
+ "end": [
+  [
+   "Čo postavíme *budúci týždeň*? 👇"
+  ],
+  [
+   "daj follow · svahfollowerov.online"
+  ]
+ ]
+}
