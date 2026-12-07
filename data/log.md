@@ -591,3 +591,8 @@
 - 🎬 REEL **Dgn6ggrtX3i** (skola0612, 28 s, Brian, `&den`) – formát „vy ste navrhli → postavili sme + HLASOVANIE“: lyžiarska škola → riaditeľka Vanessa → zástupca Matej → heliport už máme → hlasovanie 1 krasokorčuľovanie / 2 veľké skoky. Popis overený ✅.
 - ⏭️ ĎALEJ: spočítať hlasy 1/2 pod Dgn6ggrtX3i a postaviť víťaza; reel „nábor trénerov freestylu“ pre adr1._.nn.
 - POSLEDNÝ_KOMENT_TS: 2026-12-06T22:00:00Z
+
+## 7.12 ráno – nový štýl reelov (pokyn Samuela)
+- Pravidlá: háčik pre cudzích v 1. sekunde, 8–15 s, žiadne „nová funkcia“ ako téma, každý reel iný formát, 3–4 týždenne, merať zhliadnutia po 24 h.
+- Reel **Dgo5S8etUL-** (script hook0712, 14,4 s): „9 413 ľudí, jeden svah – každý lyžiar = 1 follower – napíš farbu bundy, ráno lyžuješ“. Popis overený cez API.
+- ⏭️ Zapísať zhliadnutia po 24 h a porovnať s Dgn6ggrtX3i (dlhý formát).
