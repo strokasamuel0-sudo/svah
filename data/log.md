@@ -596,3 +596,15 @@
 - Pravidlá: háčik pre cudzích v 1. sekunde, 8–15 s, žiadne „nová funkcia“ ako téma, každý reel iný formát, 3–4 týždenne, merať zhliadnutia po 24 h.
 - Reel **Dgo5S8etUL-** (script hook0712, 14,4 s): „9 413 ľudí, jeden svah – každý lyžiar = 1 follower – napíš farbu bundy, ráno lyžuješ“. Popis overený cez API.
 - ⏭️ Zapísať zhliadnutia po 24 h a porovnať s Dgn6ggrtX3i (dlhý formát).
+
+## 7.12 noc – nočný beh
+- IG: 9 453 sledovateľov (+40 za deň).
+- Výsledok hlasovania pod Dgn6ggrtX3i: **2 veľké skoky 11 : 4** krasokorčuľovanie.
+- Reel Dgo5S8etUL- (krátky háčik, ráno): ~2 024 zhliadnutí / 54 ♥ / 15 kom. za ~15 h – porovnateľné s dlhým Dgn6ggrtX3i (2 143 / 55 / 22 za ~25 h). Nie prelom; komentáre = hlavne farby búnd.
+- Sync: +16 lyžiarov (farby z komentov pod Dgo5S8etUL-, hlasujúci), jakub_karkas → ratrak, adelaklukova → personál hotela. Nefollowerov (michal.reisinger13, __lexaaass__, _krystofjaluvka_.15, lukaslittmann, patrik_ch1, mathi_marvi) nepridané.
+- Funkcia: **MAMUTÍ MOSTÍK K-200** (BIG_TH=JUMP_TH+.2) – 5 lietajúcich skokanov, tabule 120–240, červená čiara K-200, pohár; zábery bigWide/bigTop/big/bigLand. Hrateľné skoky na ňom zatiaľ NIE (len malý mostík K-95).
+- DM: snopkosamuel (žiadosť „Stále nemam lyžiara“) – prijaté, pridaný, čakáme farbu; placha.eliska → ružová bunda, odpísané. Adrián „Ďakujem“ – bez reakcie. Žiadosti len s prílohou od cudzích – ignorované.
+- ElevenLabs: Samuel mal rozrobený HOPSA text (Slovak Teen voice, Eleven v4) – po generovaní vrátené späť (text, hlas aj model).
+- Reel **DgqhArYtNDp** (skoky0712, 13 s): výsledok hlasovania → mamutí mostík → K-200 → „kto doletí najďalej?“. Popis overený.
+- ⏭️ Ďalej: spraviť mamutí mostík hrateľný (hra Skoky – výber mostíka); porovnať zhliadnutia DgqhArYtNDp vs Dgo5S8etUL-; náborové video tréner freestyle (sľub Adriánovi).
+- POSLEDNÝ_KOMENT_TS: 2026-12-07T22:30:00Z
