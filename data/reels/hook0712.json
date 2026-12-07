@@ -1,0 +1,21 @@
+{
+ "align": "cust",
+ "focus": "fandaaaaaaaaaaaaaa_p",
+ "voice": "voice_hook0712",
+ "out": "reel_hook0712",
+ "boardN": 9413,
+ "goal": [10000, "Do 10 000 🎉"],
+ "sents": [
+  "Na tomto svahu lyžuje deväťtisíc ľudí z Instagramu.",
+  "Každý lyžiar je jeden follower.",
+  "Napíš komentár a ráno lyžuješ aj ty.",
+  "Farbu bundy si vyberieš sám."
+ ],
+ "segs": [
+  {"shot": "aerial", "cap": ["*9 413* ľudí 🎿", "jeden svah"], "y": 1400},
+  {"shot": "crowdWide", "cap": ["každý lyžiar =", "*1 follower*"], "y": 1400},
+  {"shot": "liftRide", "cap": ["napíš komentár 👇", "*ráno lyžuješ aj ty*"], "y": 1400},
+  {"shot": "cust", "cap": ["vyber si *farbu bundy* 🎨"], "y": 1400}
+ ],
+ "end": [["Napíš *farbu bundy* 👇"], ["follow · svahfollowerov.online"]]
+}
