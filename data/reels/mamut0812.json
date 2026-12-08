@@ -1,0 +1,27 @@
+{
+ "align": "cust",
+ "focus": "fandaaaaaaaaaaaaaa_p",
+ "voice": "voice_mamut0812",
+ "out": "reel_mamut0812",
+ "boardN": 9453,
+ "goal": [10000, "Do 10 000 🎉"],
+ "jumpBig": true,
+ "jumpTap": 0.95,
+ "jumpWind": 1.4,
+ "jumpTakeoffSeg": 2,
+ "sents": [
+  "Takto sa skáče na našom mamutom mostíku.",
+  "Nájazd vyše sto kilometrov za hodinu.",
+  "Odraz.",
+  "A letí. Letí. Cez dvesto metrov!",
+  "Teraz ty. Napíš, koľko si skočil."
+ ],
+ "segs": [
+  {"shot": "bigTop", "cap": ["skok na *MAMUTOM MOSTÍKU* 🚀"], "y": 1400},
+  {"shot": "jumpPlay", "cap": ["nájazd *115 km/h* 💨"], "y": 1500, "ov": "jumpHud"},
+  {"shot": "jumpPlay", "cap": ["*ODRAZ!*"], "y": 1500, "ov": "jumpHud"},
+  {"shot": "jumpPlay", "cap": ["cez *200 m?* 😱"], "y": 1500, "ov": "jumpHud"},
+  {"shot": "jumpPlay", "cap": ["teraz *TY* 👇", "Hry → Mamutí mostík"], "y": 1500, "ov": "jumpHud"}
+ ],
+ "end": [["Napíš, *koľko si skočil* 👇"], ["svahfollowerov.online"]]
+}
