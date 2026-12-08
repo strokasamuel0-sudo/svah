@@ -253,7 +253,7 @@
   <div id="runPick"></div>
 </div>
 <div id="game"><div class="gtop"><b id="gTime">3</b><small>← → / ťukaj šípky / nakloň mobil · Esc koniec</small></div><button id="gL" class="gbtn" aria-label="doľava">◀</button><button id="gR" class="gbtn" aria-label="doprava">▶</button><div id="gEnd"><div id="gRes"></div><div class="gacts"><button id="gShot">📸 Uložiť výsledok</button><button id="gAgain">↻ Znova</button><button id="gQuit">Koniec</button></div></div></div>
-<div id="gamesMenu"><div class="gmh">🎮 Hry na svahu</div><button id="gmBob"><span>🎢</span><b>Bobová jazda<i>NOVÉ</i></b><small>Zjazd po bobovej dráhe na čas – brzdi pred zákrutami, inak vyletíš</small></button><button id="gmJump"><span>🎿</span><b>Skoky na mostíku</b><small>Načasuj odraz, udrž rovnováhu, dopadni telemarkom</small></button><button id="gmRace"><span>⏱</span><b>Zjazd na čas</b><small>Prejdi bránky čo najrýchlejšie</small></button></div>
+<div id="gamesMenu"><div class="gmh">🎮 Hry na svahu</div><button id="gmBig"><span>🚀</span><b>Mamutí mostík<i>NOVÉ</i></b><small>K-200 – vyhrali ste ho v hlasovaní. Doletíš cez 200 m?</small></button><button id="gmBob"><span>🎢</span><b>Bobová jazda</b><small>Zjazd po bobovej dráhe na čas – brzdi pred zákrutami, inak vyletíš</small></button><button id="gmJump"><span>🎿</span><b>Skoky na mostíku</b><small>Načasuj odraz, udrž rovnováhu, dopadni telemarkom</small></button><button id="gmRace"><span>⏱</span><b>Zjazd na čas</b><small>Prejdi bránky čo najrýchlejšie</small></button></div>
 <div id="jgame"><div class="jtop"><b id="jDist">0,0 m</b><span id="jHint">Priprav sa…</span><small><span id="jWind"></span> · <span id="jBest"></span></small></div>
   <div class="jbal"><i id="jBal"></i></div>
   <button id="jL" class="gbtn" aria-label="vľavo">◀</button><button id="jGo">ODRAZ<small>ťukni / medzerník</small></button><button id="jR" class="gbtn" aria-label="vpravo">▶</button>
@@ -560,10 +560,12 @@ const ROLE_TXT = {
 };
 const RATRAK_CHIEF='_r.majerech_'; /* vedúci ratrakárov – prianie z 25.–26. 11. (Deň 1, Deň 2…) */
 function groomDriver(st){ const c=ROLES.ratrak.filter(u=>roleOf.get(u)==='ratrak'); if(!c.length) return ''; if(c.includes(RATRAK_CHIEF)&&st.session%2===0) return RATRAK_CHIEF; const o=c.filter(u=>u!==RATRAK_CHIEF); return o.length?o[Math.floor(st.session/2)%o.length]:c[0]; }
-const ROLE_CHIEF={'adr1._.nn':'👑 HLAVNÝ TRÉNER FREESTYLE','michal_srutek':'👑 ŠÉF POLÍCIE NA SVAHU','jo_yuri_fanpage222':'👑 HLAVNÁ TRÉNERKA SNOWBOARDU','vanesskatomsickova':'👑 RIADITEĽKA LYŽIARSKEJ ŠKOLY','matej__________s':'⭐ ZÁSTUPCA RIADITEĽKY LYŽ. ŠKOLY','eliska.dzurikova':'👑 VEDÚCA VLEKU','stan.peduzzi':'👑 VELITEĽ ZASNEŽOVANIA','_kubaku_official':'👑 HLAVNÝ DJ'}; /* prianie z DM 27. 11. */
+const ROLE_CHIEF={'adr1._.nn':'👑 HLAVNÝ TRÉNER FREESTYLE','michal_srutek':'👑 ŠÉF POLÍCIE NA SVAHU','jo_yuri_fanpage222':'👑 HLAVNÁ TRÉNERKA SNOWBOARDU','vanesskatomsickova':'👑 RIADITEĽKA LYŽIARSKEJ ŠKOLY','matej__________s':'⭐ ZÁSTUPCA RIADITEĽKY LYŽ. ŠKOLY','eliska.dzurikova':'👑 VEDÚCA VLEKU','stan.peduzzi':'👑 VELITEĽ ZASNEŽOVANIA','_kubaku_official':'👑 HLAVNÝ DJ','annabellka2014':'👑 VEDÚCA MAMUTIEHO MOSTÍKA','lukaslesko999':'🍹 VEDÚCI BUFETU'}; /* prianie z DM 27. 11. */
 function roleLive(p){ const t0=roleLive0(p), c=ROLE_CHIEF[p.u]; return c?c+' · '+t0:t0; }
+const ROLE_LIVE_U={'annabellka2014':'štartuje skokanov na mamutom mostíku 🚀','lukaslesko999':'varí detský punč v bufete 🍹'}; /* priania z komentov 8. 12. */
 function roleLive0(p){
   const t = (Date.now()/1000)%86400;
+  if (ROLE_LIVE_U[p.u]) return ROLE_LIVE_U[p.u];
   if (p.role==='ratrak'&&p.u===RATRAK_CHIEF){ const st=groomState(t); return '👑 VEDÚCI RATRAKÁROV · '+(st.active&&groomDriver(st)===p.u?'práve sám upravuje '+(st.run.w===2?'snowpark':'zjazdovku '+st.run.label):'riadi garáž ratraku'); }
   if (p.role==='ratrak'){ const st=groomState(t); if(st.active && groomDriver(st)===p.u) return 'práve upravuje '+(st.run.w===2?'snowpark':'zjazdovku '+st.run.label); return st.active?'čaká v garáži, teraz jazdí kolega':'ďalšia jazda o '+hhmm(st.next); }
   if (p.role==='rescue') return heliState(t).flying ? 'letí vrtuľníkom na vrchol' : 'pohotovosť pri heliporte';
@@ -2402,10 +2404,11 @@ $('gQuit').onclick=endGame;
 /* ---------- 🎿 SKOKY NA MOSTÍKU (nová hra, 19. 11.) ---------- */
 const JG={on:false};
 const JK=95, JUMP_KEY='svah_jump_best';
-function jgBest(){ try{ const v=parseFloat(localStorage.getItem(JUMP_KEY)); return v>0?v:0; }catch(e){ return 0; } }
+let JBIG=false; const JW=()=>(JBIG&&WORLD.big)?WORLD.big:WORLD.jump, JKc=()=>JBIG?200:JK, JKEY=()=>JBIG?'svah_bigjump_best':JUMP_KEY;
+function jgBest(){ try{ const v=parseFloat(localStorage.getItem(JKEY())); return v>0?v:0; }catch(e){ return 0; } }
 function jgEl(id){ return document.getElementById(id); }
 function startJump(pIdx, opts={}){
-  const J=WORLD.jump; if(!J||!J.JP){ toast('Mostík sa ešte stavia…'); return; }
+  JBIG=!!opts.big&&!!WORLD.big; const J=JW(); if(!J||!J.JP){ toast('Mostík sa ešte stavia…'); return; }
   if(GAME.on) endGame();
   const p = pIdx>=0 && people[pIdx] && (people[pIdx].kind==='ski'||people[pIdx].kind==='role') ? people[pIdx] : null; /* 22.11: aj ľudia s rolou skáču so svojím menom a farbou */
   try{ window.goatcounter&&window.goatcounter.count&&window.goatcounter.count({path:'skoky-start',title:'Skoky na mostíku – štart',event:true}); }catch(e){}
@@ -2421,13 +2424,13 @@ function startJump(pIdx, opts={}){
     gameCrowd(false); $('card').style.display='none'; $('top').style.display='none'; $('labels').style.display='none'; $('cta').style.display='none';
     jgEl('jgame').style.display='block'; jgEl('jEnd').style.display='none'; jgEl('jHint').textContent='Priprav sa…';
     jgEl('jWind').textContent=(JG.wind>=0?'🌬️ protivietor +':'🌬️ zadný vietor ')+JG.wind.toFixed(1).replace('.',',')+' m/s';
-    jgEl('jBest').textContent=best?'Tvoj rekord: '+best.toFixed(1).replace('.',',')+' m':'K-bod '+JK+' m';
+    jgEl('jBest').textContent=best?'Tvoj rekord: '+best.toFixed(1).replace('.',',')+' m':'K-bod '+JKc()+' m';
     controls.enabled=false;
   }
 }
 function endJump(){
   if(!JG.on) return; JG.on=false; scene.remove(JG.racer); if(JG.flag) scene.remove(JG.flag);
-  const J=WORLD.jump; if(J) for(const q of J.sk) q.g.visible=true;
+  const J=JW(); if(J) for(const q of J.sk) q.g.visible=true;
   if(!JG.demo){ gameCrowd(true); jgEl('jgame').style.display='none'; $('top').style.display=''; $('labels').style.display=''; controls.enabled=true; if(selected>=0) select(selected,false); else { $('cta').style.display='block'; showAll(); } }
 }
 function jgAction(){
@@ -2438,8 +2441,8 @@ function jgAction(){
 function jgFinish(){
   const G=JG; G.phase='out'; const d=Math.max(0,G.x);
   const style=Math.max(0,Math.min(20, 19.5 - Math.abs(G.b)*7 - (G.tele?0:3) - (G.fall?9:0) - (G.q<.4?1.5:0)));
-  const styleSum=style*3, pts=Math.max(0,60+1.8*(d-JK)+styleSum);
-  const best=jgBest(), rec=!G.fall && d>best; if(rec&&!G.demo){ try{ localStorage.setItem(JUMP_KEY,String(d)); }catch(e){} }
+  const styleSum=style*3, pts=Math.max(0,60+(JBIG?1.2:1.8)*(d-JKc())+styleSum);
+  const best=jgBest(), rec=!G.fall && d>best; if(rec&&!G.demo){ try{ localStorage.setItem(JKEY(),String(d)); }catch(e){} }
   G.res={d,style,styleSum,pts,rec,best:rec?d:best};
   if(G.demo) return;
   try{ window.goatcounter&&window.goatcounter.count&&window.goatcounter.count({path:'skoky-ciel',title:'Skoky – dopad',event:true}); }catch(e){}
@@ -2451,12 +2454,12 @@ function jgFinish(){
     R.append(b,s,tip); if(jgContest()){ const c=document.createElement('div'); c.className='jcont'; c.textContent=jgContestDay()?(G.p?'🎁 Súťaž o zubatú kuklu: odfoť tento výsledok (je na ňom tvoje meno) a screenshot daj do komentára pod súťažným videom na @svah.followerov – dnes do 23:59. Vyhráva najdlhší skok!':'🎁 Do súťaže sa rátajú len skoky s tvojím lyžiarom – najprv sa nájdi vo vyhľadávaní a skoč cez 🎿 Skoky v karte.'):'🎁 Zajtra (piatok) súťaž o zubatú kuklu – trénuj! Ešte dnes daj follow a farbu bundy do komentu, nech zajtra skáčeš so svojím lyžiarom.'; R.append(c); } jgEl('jEnd').style.display='flex'; },900);
 }
 function stepJump(now){
-  const G=JG, J=WORLD.jump; let dt=Math.min(.05,(now-G.last)/1000); G.last=now; if(G.demo&&G.fixedDt) dt=G.fixedDt;
+  const G=JG, J=JW(); let dt=Math.min(.05,(now-G.last)/1000); G.last=now; if(G.demo&&G.fixedDt) dt=G.fixedDt;
   const R=G.racer, dir=G.dir; let P=G._P||(G._P=new THREE.Vector3());
   const gyAt=x=>groundAt(G.lipP.x+dir.x*x, G.lipP.z+dir.z*x);
   if(G.phase==='count'){ G.cnt-=dt; if(!G.demo) jgEl('jHint').textContent=G.cnt>.3?'Štart o '+Math.ceil(G.cnt-.3)+' …':'ŠTART!'; if(G.cnt<=0){ G.phase='inrun'; if(!G.demo) jgEl('jHint').textContent='Ťukni ODRAZ tesne pred hranou!'; } }
   if(G.phase==='count'||G.phase==='inrun'||G.phase==='takeoff'){
-    if(G.phase!=='count'){ const slope=.38*(1-G.f)+.08; G.v=Math.min(29,G.v+dt*(9.81*slope*1.6)); G.f+=G.v*dt/(J.R2-J.R1); }
+    if(G.phase!=='count'){ const slope=.38*(1-G.f)+.08; G.v=Math.min(JBIG?(window.__bigV||32):29,G.v+dt*(9.81*slope*1.6)); G.f+=G.v*dt/(J.R2-J.R1); }
     if(G.demo && G.phase==='inrun' && G.f>=G.demoTap) jgAction();
     if(G.f>=1){ if(G.phase==='inrun') G.q=.15; G.f=1; G.phase='flight'; const ang=(-4+9*G.q)*Math.PI/180; G.vx=G.v*Math.cos(ang); G.vy=G.v*Math.sin(ang); G.x=0; G.y=G.lipP.y; if(!G.demo) jgEl('jHint').textContent='Drž rovnováhu ← →'; }
     else { P.copy(J.JP(J.R1+(J.R2-J.R1)*G.f,0)); P.y+=.25; R.position.copy(P); R.lookAt(P.x+dir.x,P.y-(.42*(1-G.f)),P.z+dir.z); G.up.rotation.x=G.phase==='count'?.2:.95; for(const k of G.skisArr) k.rotation.y=0; }
@@ -2467,7 +2470,7 @@ function stepJump(now){
     const inp=G.demo?(-G.b*2.6-G.bv*.5):G.steer;
     G.bv+=(noise*1.1 - G.wind*.12 + inp*2.6 - G.bv*1.3)*dt; G.b=Math.max(-1.2,Math.min(1.2,G.b+G.bv*dt));
     if(Math.abs(G.b)>=1.15 && !G.fall){ G.fall=true; if(!G.demo) jgEl('jHint').textContent='Ups, stratil si rovnováhu!'; }
-    const lift=G.fall?0:7.95*Math.min(1.3,(G.vx*G.vx)/(27*27))*(1-Math.pow(Math.min(1,Math.abs(G.b)),1.5))*(.62+.38*G.q)*(1+G.wind*.04);
+    const lift=G.fall?0:(JBIG?(window.__bigL||7.2):7.95)*Math.min(JBIG?(window.__bigC||1.18):1.3,(G.vx*G.vx)/(JBIG?(window.__bigS||31*31):27*27))*(1-Math.pow(Math.min(1,Math.abs(G.b)),1.5))*(.62+.38*G.q)*(1+G.wind*.04);
     G.vy+=(-9.81+lift)*dt; G.vx=Math.max(8,G.vx-dt*(.35+(G.fall?1.5:0)));
     G.x+=G.vx*dt; G.y+=G.vy*dt;
     const gy=gyAt(G.x); if(G.demo && G.t>1.2 && G.y-gy<5.5 && !G.tele) jgAction();
@@ -2497,10 +2500,10 @@ addEventListener('keyup',e=>{ if(!JG.on) return; if(['ArrowLeft','ArrowRight','a
 addEventListener('deviceorientation',e=>{ if(!JG.on||JG.useTilt!==true||e.gamma==null||JG.phase!=='flight') return; const gm=e.gamma/18; JG.steer=Math.max(-1,Math.min(1,Math.abs(gm)<.12?0:gm)); });
 jgEl('jGo').addEventListener('pointerdown',e=>{ e.preventDefault(); jgAction(); });
 for(const [id,v] of [['jL',-1],['jR',1]]){ const el=jgEl(id); el.addEventListener('pointerdown',e=>{ e.preventDefault(); JG.steer=v; }); for(const ev of ['pointerup','pointerleave','pointercancel']) el.addEventListener(ev,()=>{ if(JG.steer===v) JG.steer=0; }); }
-jgEl('jAgain').onclick=()=>{ const p=JG.p, u=JG.useTilt; endJump(); startJump(p?p.i:-1); JG.useTilt=u; };
+jgEl('jAgain').onclick=()=>{ const p=JG.p, u=JG.useTilt; const bg=JBIG; endJump(); startJump(p?p.i:-1,{big:bg}); JG.useTilt=u; };
 jgEl('jQuit').onclick=endJump;
-jgEl('jShot').onclick=async()=>{ const r=JG.res; if(!r) return; if(!JG.p){ toast('Najprv sa nájdi na svahu – potom bude skok na tvoje meno 🙂',2600); return; } const i=JG.p.i; const b=await photoCard(i,'Skok na mostíku: '+r.d.toFixed(1).replace('.',',')+' m · '+r.pts.toFixed(1).replace('.',',')+' b · '+new Date().toLocaleDateString('sk-SK')); shareImage(b,'svah-skok-'+(JG.p?JG.p.u:'svah')+'.jpg'); };
-async function jgStartUI(){ let tilt=false; try{ if(typeof DeviceOrientationEvent!=='undefined' && DeviceOrientationEvent.requestPermission){ tilt=(await DeviceOrientationEvent.requestPermission())==='granted'; } }catch(e){} startJump(selected); JG.useTilt=tilt; }
+jgEl('jShot').onclick=async()=>{ const r=JG.res; if(!r) return; if(!JG.p){ toast('Najprv sa nájdi na svahu – potom bude skok na tvoje meno 🙂',2600); return; } const i=JG.p.i; const b=await photoCard(i,(JBIG?'Mamutí mostík: ':'Skok na mostíku: ')+r.d.toFixed(1).replace('.',',')+' m · '+r.pts.toFixed(1).replace('.',',')+' b · '+new Date().toLocaleDateString('sk-SK')); shareImage(b,'svah-skok-'+(JG.p?JG.p.u:'svah')+'.jpg'); };
+async function jgStartUI(big){ let tilt=false; try{ if(typeof DeviceOrientationEvent!=='undefined' && DeviceOrientationEvent.requestPermission){ tilt=(await DeviceOrientationEvent.requestPermission())==='granted'; } }catch(e){} startJump(selected,{big:!!big}); JG.useTilt=tilt; }
 function jgContest(){ return Date.now()<Date.parse('2026-11-20T23:59:59+01:00'); }
 function jgContestDay(){ return Date.now()>=Date.parse('2026-11-20T00:00:00+01:00'); }
 if(jgContest()){ const c=document.createElement('div'); c.className='gmcont'; c.innerHTML=jgContestDay()?'🎁 <b>DNES SÚŤAŽ o zubatú kuklu</b> – kto dnes skočí najďalej, vyhráva! Nájdi sa, v karte ťukni 🎿 Skoky, výsledok odfoť a screenshot daj do komentára pod súťažným videom.':'🎁 <b>ZAJTRA (piatok) SÚŤAŽ o zubatú kuklu</b> – vyhráva najdlhší skok. Skáče sa so svojím lyžiarom, tak ešte <b>dnes daj follow a farbu bundy do komentu</b> – večer ťa pridáme na svah.'; document.querySelector('#gamesMenu .gmh').after(c); }
@@ -2508,6 +2511,7 @@ if(jgContest()){ const c=document.createElement('div'); c.className='gmcont'; c.
 { const box=jgEl('gamesMenu');
   jgEl('bGames').onclick=()=>{ box.style.display=box.style.display==='block'?'none':'block'; };
   jgEl('gmJump').onclick=()=>{ box.style.display='none'; jgStartUI(); };
+  jgEl('gmBig').onclick=()=>{ box.style.display='none'; jgStartUI(true); };
   jgEl('gmRace').onclick=()=>{ box.style.display='none'; if(selected<0||people[selected].kind!=='ski'){ const i=people.findIndex(p=>p.kind==='ski'&&p.u!==OWNER.u&&!p.run.ev); if(i>=0) select(i,false); } $('bRace').onclick(); };
   jgEl('bJump').onclick=()=>jgStartUI();
   jgEl('gmBob').onclick=()=>{ box.style.display='none'; startBob(selected); };
@@ -2515,8 +2519,9 @@ if(jgContest()){ const c=document.createElement('div'); c.className='gmcont'; c.
   if(params.has('boby')) setTimeout(()=>startBob(selected),1400);
   document.addEventListener('pointerdown',e=>{ if(!e.target.closest('#gamesMenu')&&!e.target.closest('#bGames')) box.style.display='none'; });
   if(params.has('skoky')) setTimeout(()=>jgStartUI(),1200);
+  if(params.has('mamut')) setTimeout(()=>jgStartUI(true),1400);
 }
-window.__jumpDemo={ start:(tap=.975)=>{ startJump(-1,{demo:true}); JG.demoTap=tap; JG.fixedDt=1/30; JG.wind=1.2; }, step:(n=1)=>{ for(let k=0;k<n;k++) stepJump(performance.now()); return {phase:JG.phase,x:JG.x,res:JG.res}; }, end:()=>endJump() };
+window.__jumpDemo={ start:(tap=.975,big)=>{ startJump(-1,{demo:true,big:!!big}); JG.demoTap=tap; JG.fixedDt=1/30; JG.wind=1.2; }, step:(n=1)=>{ for(let k=0;k<n;k++) stepJump(performance.now()); return {phase:JG.phase,x:JG.x,res:JG.res}; }, end:()=>endJump() };
 window.__dbg2={select:(i,f)=>select(i,f),people,showAll,startJump,JG,stepJump};
 /* ---------- 🎢 BOBOVÁ JAZDA (nová hra, 25. 11.) – zjazd po bobovej dráhe na čas, brzdi v zákrutách ---------- */
 const BG={on:false};
@@ -3307,9 +3312,9 @@ async function startReel2(SC){
   let jLastTau=-1, jLead=null;
   SH.jumpIntro=(t,T,k)=>{ const J=WORLD.jump; if(!J) return SH.crowdWide(t,T,k); const d=J.L.clone().sub(J.lip); d.y=0; d.normalize(); const n=V(-d.z,0,d.x); const M=J.lip.clone().lerp(J.L,.25); return { p:gCl(M.clone().addScaledVector(n,95-20*k).addScaledVector(d,-55+30*k).add(V(0,32,0))), q:J.T.clone().lerp(J.L,.45).add(V(0,-6,0)) }; };
   SH.jumpPlay=(t,T,k)=>{ const j=jIdx();
-    if(jLead===null){ startJump(-1,{demo:true}); JG.demoTap=SC.jumpTap||.975; JG.fixedDt=1/30; let n=0; while(JG.phase!=='flight'&&n<900){ stepJump(0); n++; } endJump(); const off=SC.jumpTakeoffSeg||1; const segL=(bounds[j+off]||0)-(bounds[j]||0); jLead=n/30-segL+(SC.jumpLead||.15); }
+    if(jLead===null){ startJump(-1,{demo:true,big:!!SC.jumpBig}); JG.demoTap=SC.jumpTap||.975; JG.fixedDt=1/30; let n=0; while(JG.phase!=='flight'&&n<900){ stepJump(0); n++; } endJump(); const off=SC.jumpTakeoffSeg||1; const segL=(bounds[j+off]||0)-(bounds[j]||0); jLead=n/30-segL+(SC.jumpLead||.15); }
     const tau=Math.max(0,t-(bounds[j]||0)+Math.max(0,jLead));
-    if(!JG.on||!JG.demo||tau<jLastTau){ if(JG.on) endJump(); startJump(SC.jumpWho?people.findIndex(p=>p.u===SC.jumpWho):-1,{demo:true}); JG.demoTap=SC.jumpTap||.975; JG.fixedDt=1/30; JG.wind=SC.jumpWind||1.4; JG.simT=0; if(jLead<0) JG.cnt=-jLead+.01; stepJump(0); JG.simT=1/30; }
+    if(!JG.on||!JG.demo||tau<jLastTau){ if(JG.on) endJump(); startJump(SC.jumpWho?people.findIndex(p=>p.u===SC.jumpWho):-1,{demo:true,big:!!SC.jumpBig}); JG.demoTap=SC.jumpTap||.975; JG.fixedDt=1/30; JG.wind=SC.jumpWind||1.4; JG.simT=0; if(jLead<0) JG.cnt=-jLead+.01; stepJump(0); JG.simT=1/30; }
     jLastTau=tau; while(JG.simT<tau){ stepJump(0); JG.simT+=1/30; }
     return { p:JG.camP.clone(), q:JG.camQ.clone() }; };
   function jumpHud(segT){ if(!JG.on) return; const al=Math.min(1,segT/.25); g.save(); g.globalAlpha=al;
