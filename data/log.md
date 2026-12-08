@@ -608,3 +608,14 @@
 - Reel **DgqhArYtNDp** (skoky0712, 13 s): výsledok hlasovania → mamutí mostík → K-200 → „kto doletí najďalej?“. Popis overený.
 - ⏭️ Ďalej: spraviť mamutí mostík hrateľný (hra Skoky – výber mostíka); porovnať zhliadnutia DgqhArYtNDp vs Dgo5S8etUL-; náborové video tréner freestyle (sľub Adriánovi).
 - POSLEDNÝ_KOMENT_TS: 2026-12-07T22:30:00Z
+
+## 8.12 noc – nočný beh
+- IG: 9 475 sledovateľov (+22 za deň).
+- Zhliadnutia stoja na ~2,1k: DgqhArYtNDp (mamutí mostík, ~23 h) 2 088 / 55 ♥ / 8 kom.; Dgo5S8etUL- 2 105 / 56 / 18; Dgn6ggrtX3i 2 177 / 55 / 22. Krátky formát ani téma zatiaľ nič nezmenili – strop je dosah na existujúcich followerov.
+- Sync: +5 lyžiarov (nelkaaa_777, nikca.malikova, karin_brab, andrea.sufliarska, annabellka2014), olinos402 → zelená bunda. annabellka2014 (prosila 4 videá) → 👑 VEDÚCA MAMUTIEHO MOSTÍKA (rola coach); lukaslesko999 (4. deň pýta punč) → 🍹 VEDÚCI BUFETU (rola hotel, punč už v bufete je). ROLE_LIVE_U = vlastný text stavu.
+- Funkcia: **mamutí mostík je HRATEĽNÝ** – v 🎮 Hry „🚀 Mamutí mostík“, K-200, vlastný rekord (svah_bigjump_best), fyzika: nájazd 32 m/s, vztlak 7.2 (demo: odraz .9→163 m, .95→237 m, .975→268 m). URL ?mamut spustí hru. Reel shot jumpPlay podporuje SC.jumpBig.
+- DM: nič nové na vybavenie (len lajky); žiadosti len s prílohou od cudzích – ignorované.
+- ElevenLabs: zase prepnuté na Brian/Multilingual v2 a potom vrátené Samuelovi (HOPSA text, Slovak Teen voice, Eleven v4).
+- Reel **DgtB5psNGKf** (mamut0812, 17,3 s) – nový formát GAMEPLAY: celý skok s ukazovateľom metrov, dopad 239 m, výzva „Hry → Mamutí mostík, napíš koľko si skočil“. Popis overený.
+- ⏭️ Ďalej: náborové video tréner freestyle (sľub Adriánovi); zbierať výsledky skokov z komentov → rebríček; zhliadnutia sú na strope ~2k – treba formát, ktorý zdieľajú (výzva/súťaž), alebo reálne zábery od Samuela.
+- POSLEDNÝ_KOMENT_TS: 2026-12-08T22:20:00Z
