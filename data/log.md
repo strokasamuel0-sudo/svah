@@ -626,6 +626,7 @@
 - Sync: +10 lyžiarov (nxtyyx ružová, ninausmievava01 fialová, p.majercik8 modrá/sánky, susto52 zelená snowboard, j.nedvidek_off tyrkysová, martin868220 čašník v bufete, dorkovci, lulineeeeekk rolbár, studioexplodetv, samuel.kroutil kukla). Hokej: milanko2432, michalko090595, sadvarlukas7 → modrý tím. a.m.i_cheer ružová.
 - DM: Patrik (studioexplodetv, prosil o pridanie) a Samuel Kroutil (kukla, dolet) – žiadosti prijaté, odpovedané. Ostatné žiadosti len prílohy od cudzích – ignorované.
 - Počet followerov nezistený (IG 429 rate limit).
-- Reel: Samuel vymyslí nápad sám (priestor na upútanie nových ľudí).
+- 🎬 REEL **Dg8fLolNRkO** (rebricek1412, 20,3 s): „REBRÍČEK skokov“ – Zoe 228 m, Matylda 200 m, karin_brab 190 m (podľa komentov), výzva „prekonáš ich?“. Hlas Brian (Multilingual v2), Pôvodné, popis overený. ElevenLabs vrátené (Eleven v4, Samuelov JCB text, Brian) – kreditov ostáva ~350, treba dobiť.
+- DM po výzve Samuela „odpíš na všetky“: odpovedané Adriánovi, Anete, Nelke; zvyšok sú reakcie a prílohy od cudzích (ignorované).
 - ⏭️ Ďalej: reel podľa Samuelovho nápadu; náborové video tréner freestyle (Adrián); rebríček skokov z komentov (matylda 200, zemanova_zoe 228, karin_brab 190).
-- POSLEDNÝ_KOMENT_TS: 2026-12-14T19:24:00Z
+- POSLEDNÝ_KOMENT_TS: 2026-12-14T22:00:00Z
