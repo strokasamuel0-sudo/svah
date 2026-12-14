@@ -619,3 +619,13 @@
 - Reel **DgtB5psNGKf** (mamut0812, 17,3 s) – nový formát GAMEPLAY: celý skok s ukazovateľom metrov, dopad 239 m, výzva „Hry → Mamutí mostík, napíš koľko si skočil“. Popis overený.
 - ⏭️ Ďalej: náborové video tréner freestyle (sľub Adriánovi); zbierať výsledky skokov z komentov → rebríček; zhliadnutia sú na strope ~2k – treba formát, ktorý zdieľajú (výzva/súťaž), alebo reálne zábery od Samuela.
 - POSLEDNÝ_KOMENT_TS: 2026-12-08T22:20:00Z
+
+## 14.12 noc – nočný beh (po pauze 8.–14.12.)
+- Pauza: Chrome rozšírenie bolo 11.–14.12. nedostupné. Komentáre stiahnuté od 8.12. (35 nových).
+- Zhliadnutia: DgtB5psNGKf (mamutí mostík GAMEPLAY) **3 009** / 62 ♥ / 8 kom. = najlepší reel od Nočného svahu; DgqhArYtNDp 2 443; Dgo5S8etUL- 2 345; Dgn6ggrtX3i 2 329. Hrateľný gameplay formát dosiahol viac ako ostatné.
+- Sync: +10 lyžiarov (nxtyyx ružová, ninausmievava01 fialová, p.majercik8 modrá/sánky, susto52 zelená snowboard, j.nedvidek_off tyrkysová, martin868220 čašník v bufete, dorkovci, lulineeeeekk rolbár, studioexplodetv, samuel.kroutil kukla). Hokej: milanko2432, michalko090595, sadvarlukas7 → modrý tím. a.m.i_cheer ružová.
+- DM: Patrik (studioexplodetv, prosil o pridanie) a Samuel Kroutil (kukla, dolet) – žiadosti prijaté, odpovedané. Ostatné žiadosti len prílohy od cudzích – ignorované.
+- Počet followerov nezistený (IG 429 rate limit).
+- Reel: Samuel vymyslí nápad sám (priestor na upútanie nových ľudí).
+- ⏭️ Ďalej: reel podľa Samuelovho nápadu; náborové video tréner freestyle (Adrián); rebríček skokov z komentov (matylda 200, zemanova_zoe 228, karin_brab 190).
+- POSLEDNÝ_KOMENT_TS: 2026-12-14T19:24:00Z
